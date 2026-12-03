@@ -1,0 +1,4 @@
+<component schema="1" version="0.1.0" uid="uid://l7m2yp54ynebzhhyi2g3jsgjne" name="Arm link">
+  <solid id="bar" geometry="box" size="0.11 0.018 0.008" color="0.30 0.53 0.70 1"/>
+  <primary body="bar"/>
+</component>

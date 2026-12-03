@@ -1,0 +1,8 @@
+<scenario schema="1" version="0.1.0" uid="uid://amrvhzskpydhslqua5z5eb4ghi" name="DIY Wheel rotates and samples its axle">
+  <template path="environment.scene.xml" uid="uid://ccu2a4rcbbigrjbtrd5467mada"/>
+  <include id="bench" ownership="owned" path="system.xml" position="0 0 0.14" placement="fixed" uid="uid://uefnfd37p5egljwvooz4px4czi">
+    <anchor endpoint="primary"/>
+  </include>
+  <program id="wheel_rotation" manifest="tests/wheel_rotation/Cargo.toml" timeout_ns="1000000000"/>
+  <connection id="measurement" from="bench.encoder.state" to="scenario.encoder.state"/>
+</scenario>

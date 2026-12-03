@@ -1,0 +1,4 @@
+<system schema="1" version="0.1.0" uid="uid://5xznrh2synb5jnc4vguhojdpha" name="Cube">
+  <include id="geometry" ownership="owned" path="components/cube/component.xml"/>
+  <primary child="geometry"/>
+</system>

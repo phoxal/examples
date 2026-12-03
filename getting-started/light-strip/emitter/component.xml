@@ -1,0 +1,13 @@
+<component schema="1" version="0.1.0" uid="uid://2usypt7x6bdudakr7gf3qc3lay" name="Three-emitter strip">
+  <solid id="case" geometry="box" size="0.14 0.025 0.015" color="0.12 0.16 0.20 1"/>
+  <primary body="case"/>
+  <light id="left" label="Left emitter" body="case" model="indicator" position="-0.04 0 0.009" color="1 0.4 0.06" power_w="0.05" peak_cd="0.02" half_intensity_deg="20" range_m="0.25"/>
+  <light id="center" label="Center emitter" body="case" model="indicator" position="0 0 0.009" color="1 0.4 0.06" power_w="0.05" peak_cd="0.02" half_intensity_deg="20" range_m="0.25"/>
+  <light id="right" label="Right emitter" body="case" model="indicator" position="0.04 0 0.009" color="1 0.4 0.06" power_w="0.05" peak_cd="0.02" half_intensity_deg="20" range_m="0.25"/>
+  <battery id="supply" body="case" voltage="5" max_w="10" capacity_j="100" initial_j="100"/>
+  <computing id="controller" label="Emitter Host" body="case" profile="phoxal.virtual.v1"/>
+  <driver manifest="driver/Cargo.toml" tick_ns="10000000" memory_bytes="131072" fuel_per_callback="1000000"/>
+  <simulation>
+    <map_light port="light.set" targets="left center right"/>
+  </simulation>
+</component>

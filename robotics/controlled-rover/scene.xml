@@ -1,0 +1,4 @@
+<scene schema="1" version="0.1.0" uid="uid://v767ipkpvjhsdks5j3blprlx5u" name="Controlled Rover">
+  <environment gravity="0 0 -9.80665" step_ns="2000000" seed="1" ground="true" />
+  <include id="rover" label="Rover" ownership="owned" path="system.xml" position="0 0 0.08" placement="free" />
+</scene>

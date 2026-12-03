@@ -1,0 +1,14 @@
+<project schema="1" uid="uid://lbcfbuzsallrlb2gnpw5m7lphe" name="Native camera target detection" entry="scene.xml">
+  <definition path="system.xml"/>
+  <definition path="scene.xml"/>
+  <definition path="behaviors/detector/behavior.xml"/>
+  <definition path="camera/component.xml"/>
+  <definition path="environment.scene.xml"/>
+  <definition path="panel/component.xml"/>
+  <definition path="panel/geometry/component.xml"/>
+  <definition path="scenario.xml"/>
+  <library release="v0.1.0" commit="741c491df9feb9c0f8b9f60ce78bc9318c3ec76e">
+    <dependency id="battery-reserve" uid="uid://dirbwekianbqnampwovofmna3y"/>
+    <dependency id="depth-obstacle" uid="uid://ad3dymrl5fapvjvoqy2op4kcte"/>
+  </library>
+</project>

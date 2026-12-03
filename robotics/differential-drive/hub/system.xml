@@ -1,0 +1,32 @@
+<system schema="1" version="0.1.0" uid="uid://queswceb65hmdjdlb74sthztgm" name="Differential Drive · DDSM115 hubs">
+  <include id="frame" ownership="owned" path="component.xml"/>
+  <primary child="frame"/>
+  <host component="computer" computing="host"/>
+  <include ownership="library" dependency="jetson-orin-nano" id="computer" label="Computing" position="0.095 0 0.0455"/>
+  <include ownership="library" dependency="makita-bl1860b" id="battery" position="-0.105 0 0.0695"/>
+  <include ownership="library" dependency="ddsm115" id="left" label="Left hub motor" position="0 0.18 -0.02165" rotation="-0.7071067811865475 0 0 0.7071067811865476"/>
+  <include ownership="library" dependency="ddsm115" id="right" label="Right hub motor" position="0 -0.18 -0.02165" rotation="0.7071067811865475 0 0 0.7071067811865476"/>
+  <attachment id="fit_computer" a="frame.solid:chassis" b="computer.solid:housing" frame_a="0.095 0 0.0455" collide="false" geometry_b="d7b88f8312c9ab8a963256db23dcf5bb26b5579788bcc9f01863320cc3753088"/>
+  <attachment id="fit_battery" a="frame.solid:chassis" b="battery.solid:housing" frame_a="-0.105 0 0.0695" collide="false" geometry_b="f82e0e71c44485222cc296f824708dd94a89698e808e225b00e3240dac720d63"/>
+  <attachment id="fit_left" a="frame.solid:chassis" b="left.solid:stator" frame_a="0 0.18 -0.02165" rotation_a="-0.7071067811865475 0 0 0.7071067811865476" collide="false" geometry_b="24c39d921914b99eea0dd413c3221f86bf9a602067ed2ce12aa7a29de5055086"/>
+  <attachment id="fit_right" a="frame.solid:chassis" b="right.solid:stator" frame_a="0 -0.18 -0.02165" rotation_a="0.7071067811865475 0 0 0.7071067811865476" collide="false" geometry_b="24c39d921914b99eea0dd413c3221f86bf9a602067ed2ce12aa7a29de5055086"/>
+  <behavior dependency="differential-motion" id="motion" fuel_per_callback="1000000">
+    <setting name="wheel_radius" measure="cylinder_radius" solid="left.solid:wheel" region="Rubber tread"/>
+    <setting name="track_width" measure="cylinder_center_distance" a="left.solid:wheel" a_region="Rubber tread" b="right.solid:wheel" b_region="Rubber tread"/>
+    <setting name="maximum_wheel_speed" value="12"/>
+  </behavior>
+  <behavior dependency="differential-odometry" id="odometry" fuel_per_callback="1000000">
+    <setting name="wheel_radius" measure="cylinder_radius" solid="left.solid:wheel" region="Rubber tread"/>
+    <setting name="track_width" measure="cylinder_center_distance" a="left.solid:wheel" a_region="Rubber tread" b="right.solid:wheel" b_region="Rubber tread"/>
+    <setting name="maximum_wheel_speed" value="12"/>
+  </behavior>
+  <controller>
+    <export_port port="drive" target="motion.drive"/>
+    <export_port port="odometry" target="odometry.estimate"/>
+    <export_port port="left_encoder" target="left.encoder.state"/>
+  </controller>
+  <connection id="drive_left" from="motion.left.velocity" to="left.motor.velocity"/>
+  <connection id="drive_right" from="motion.right.velocity" to="right.motor.velocity"/>
+  <connection id="read_left" from="left.encoder.state" to="odometry.left.state"/>
+  <connection id="read_right" from="right.encoder.state" to="odometry.right.state"/>
+</system>

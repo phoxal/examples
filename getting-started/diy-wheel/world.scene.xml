@@ -1,0 +1,6 @@
+<scene schema="1" version="0.1.0" uid="uid://mw4pgex77bh7vjliy5esn3tkli" name="DIY Wheel rotates and samples its axle Scene">
+  <environment step_ns="2000000"/>
+  <include id="bench" ownership="owned" path="system.xml" position="0 0 0.14" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

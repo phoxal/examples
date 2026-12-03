@@ -1,0 +1,30 @@
+<system schema="1" version="0.1.0" uid="uid://w3rfpjucsjhepimbd6tc5hm7ba" name="Native camera bench">
+  <include id="camera" label="Camera module" path="camera/component.xml" ownership="owned"/>
+  <primary child="camera"/>
+  <host component="camera" computing="controller"/>
+  <behavior id="detector" path="behaviors/detector/behavior.xml" fuel_per_callback="1000000">
+    <setting name="rgb_size" value="[1920,1080]"/>
+    <setting name="depth_size" value="[64,40]"/>
+  </behavior>
+  <behavior dependency="battery-reserve" id="battery_reserve">
+    <setting name="enter_below" value="0.2"/>
+    <setting name="recover_at" value="0.3"/>
+  </behavior>
+  <behavior dependency="depth-obstacle" id="depth_obstacle">
+    <setting name="near_distance" value="2.0"/>
+    <setting name="minimum_valid_samples" value="4"/>
+    <setting name="maximum_sample_age_ns" value="40000000"/>
+  </behavior>
+  <controller>
+    <export_port port="battery" target="camera.battery.state"/>
+    <export_port port="reserve" target="battery_reserve.reserve"/>
+    <export_port port="obstacle" target="depth_obstacle.obstacle"/>
+  </controller>
+  <connection id="frames" from="camera.rgb.frame" to="detector.rgb.frame"/>
+  <connection id="mirror_frames" from="camera.rgb.frame" to="detector.mirror.frame"/>
+  <connection id="distances" from="camera.depth.frame" to="detector.depth.frame"/>
+  <connection id="obstacle_depth" from="camera.depth.frame" to="depth_obstacle.depth.frame"/>
+  <connection id="supply" from="camera.battery.state" to="detector.battery.state"/>
+  <connection id="reserve_supply" from="camera.battery.state" to="battery_reserve.battery.state"/>
+  <connection id="indicate" from="detector.indicator.set" to="camera.indicator.set"/>
+</system>

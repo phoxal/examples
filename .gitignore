@@ -1,0 +1,4 @@
+.DS_Store
+.phoxal/
+.phoxal-release-library/
+target/

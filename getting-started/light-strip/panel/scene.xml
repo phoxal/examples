@@ -1,0 +1,6 @@
+<scene schema="1" version="0.1.0" uid="uid://fwnheqd6dkjyd774usagtzsbri" name="Light panel">
+  <environment step_ns="2000000" ground="false"/>
+  <include id="strip" label="Light panel" ownership="owned" path="system.xml" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

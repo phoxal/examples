@@ -1,0 +1,4 @@
+<system schema="1" version="0.1.0" uid="uid://ptmczbw5ozdy7himg47zyy6ya4" name="Instrumented carriage" category="Mechanism">
+  <include id="mechanism" ownership="owned" path="carriage/component.xml"/>
+  <primary child="mechanism"/>
+</system>

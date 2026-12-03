@@ -1,0 +1,11 @@
+<scenario schema="1" version="0.1.0" uid="uid://mwpn7tgmyze4nbgzyixruxcfwq" name="RGB, depth and Battery detection">
+  <template path="environment.scene.xml" uid="uid://a7glpll6mbl7fcham5bzjow3xq"/>
+  <include id="bench" path="system.xml" ownership="owned" placement="fixed" uid="uid://w3rfpjucsjhepimbd6tc5hm7ba">
+    <anchor endpoint="primary"/>
+  </include>
+
+  <program id="detect" manifest="tests/detect/Cargo.toml" timeout_ns="400000000"/>
+  <connection id="battery" from="bench.battery" to="scenario.battery.state"/>
+  <connection id="reserve" from="bench.reserve" to="scenario.reserve"/>
+  <connection id="obstacle" from="bench.obstacle" to="scenario.obstacle"/>
+</scenario>

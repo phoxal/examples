@@ -1,0 +1,10 @@
+<project schema="1" uid="uid://74vcnidooo2ycl2zy2zpgrpzbm" name="Collector shoulder" entry="scenario.xml">
+  <definition path="system.xml"/>
+  <definition path="scenario.xml"/>
+  <definition path="environment.scene.xml"/>
+  <definition path="stand.component.xml"/>
+  <library release="v0.1.0" commit="741c491df9feb9c0f8b9f60ce78bc9318c3ec76e">
+    <dependency id="collector-arm" uid="uid://thp74zwhuah6oeu5ezc4ybn4me"/>
+    <dependency id="joint-position" uid="uid://gwsp3bihezd3reckdhqndr5nme"/>
+  </library>
+</project>

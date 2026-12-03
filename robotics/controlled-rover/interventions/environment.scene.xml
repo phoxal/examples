@@ -1,0 +1,5 @@
+<scene schema="1" version="0.1.0" uid="uid://zrghxuvc7zmnpo2vbxofh5siyu" name="Physical Scenario inputs">
+  <environment gravity="0 0 -9.80665" step_ns="2000000" seed="7" ground="true" />
+  <include id="button" label="Spring switch" ownership="owned" path="button/component.xml" position="1 0 0.05" placement="fixed"><anchor endpoint="primary" /></include>
+  <include id="obstacle" label="Drop obstacle" ownership="external" path="obstacle/project.xml" uid="uid://wzxehhdqhnhn3icibe7iedvxqm" position="2 0 0.5" placement="free" />
+</scene>

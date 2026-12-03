@@ -1,0 +1,15 @@
+<project schema="1" uid="uid://4izet7nlqcffcyx7gltplxyqxe" name="Differential Drive" entry="scene.xml">
+  <definition path="system.xml"/>
+  <definition path="scene.xml"/>
+  <definition path="barrier/component.xml"/>
+  <definition path="barrier/geometry/component.xml"/>
+  <definition path="component.xml"/>
+  <definition path="electronics/component.xml"/>
+  <definition path="environment.scene.xml"/>
+  <definition path="scenario.xml"/>
+  <definition path="wheel/component.xml"/>
+  <library release="v0.1.0" commit="741c491df9feb9c0f8b9f60ce78bc9318c3ec76e">
+    <dependency id="differential-motion" uid="uid://e2go77r44rml5o7silkahpknai"/>
+    <dependency id="differential-odometry" uid="uid://4rufjuqcabkftdybp4gzztjxpi"/>
+  </library>
+</project>

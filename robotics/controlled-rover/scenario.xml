@@ -1,0 +1,7 @@
+<scenario schema="1" version="0.1.0" uid="uid://m7ftntc6bs3zvmshxooskhyygi" name="Controlled Rover">
+  <template path="environment.scene.xml" uid="uid://7a23reup6bj4hozr5fp2ottfdq"/>
+  <include id="rover" label="Rover" ownership="owned" path="system.xml" position="0 0 0.08" placement="free" uid="uid://dsvbk5ihrbhklkbnzh6kwi6vbe"/>
+  <program id="drive" manifest="tests/drive/Cargo.toml" timeout_ns="4000000000" />
+  <connection id="command_drive" from="scenario.drive" to="rover.drive"/>
+  <connection id="observe_target" from="rover.target" to="scenario.target"/>
+</scenario>

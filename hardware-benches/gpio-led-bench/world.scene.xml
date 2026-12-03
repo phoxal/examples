@@ -1,0 +1,6 @@
+<scene schema="1" version="0.1.0" uid="uid://zolg5nvhlrfipi2rwyjdkwomnm" name="GPIO LED bench">
+  <environment step_ns="2000000" ground="false" sun_lux="0" ambient_light="28" sky_brightness="0.018" exposure_ev="7.5"/>
+  <include id="board" label="GPIO LED bench" ownership="owned" path="system.xml" position="0 0 0.012" rotation="0 0 1 0" placement="fixed" uid="uid://m5tnukv54rhqji5rebidm4x66m">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

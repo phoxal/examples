@@ -1,0 +1,9 @@
+<scenario schema="1" version="0.1.0" uid="uid://4mjneebwnzbbnns3t3hn3duxom" name="Drive and verify DDSM115 hub odometry">
+  <template path="environment.scene.xml" uid="uid://djid2gxgxvntlkgfoqxvpqxfie"/>
+  <include id="rover" label="Rover" path="system.xml" ownership="owned" position="0 0 0.072" placement="free" uid="uid://queswceb65hmdjdlb74sthztgm"/>
+
+  <program id="drive" manifest="tests/drive/Cargo.toml" timeout_ns="3500000000"/>
+  <connection id="command" from="scenario.drive" to="rover.drive"/>
+  <connection id="estimate" from="rover.odometry" to="scenario.odometry"/>
+  <connection id="encoder_read" from="rover.left_encoder" to="scenario.left_encoder"/>
+</scenario>

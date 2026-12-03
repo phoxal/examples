@@ -1,0 +1,8 @@
+<component schema="1" version="0.1.0" uid="uid://d75yunuzljehraxumy4ocrvsj4" name="Flywheel bench mechanism">
+  <solid id="bracket" label="Bench stand" geometry="glb" asset="assets/stand.glb" scale="0.001" up="+Y" forward="+X" collider="convex" mass="0.16" center="-0.013 -0.002 0.008" inertia="0.000095 0.00016 0.00020 0 0 0" color="1 1 1 1"/>
+  <solid id="upright" label="Mounting upright" geometry="glb" asset="assets/upright.glb" scale="0.001" up="+Y" forward="+X" collider="convex" mass="0.07" center="-0.0104 0.014 0.024" inertia="0.000030 0.000032 0.000005 0 0 0" color="1 1 1 1"/>
+  <joint id="stand_support" label="Upright to base" kind="fixed" a="bracket" b="upright" frame_a="-0.0104 0.0133 0.007" frame_b="-0.0104 0.0133 0.007"/>
+  <primary body="bracket"/>
+  <battery id="bench_supply" body="bracket" capacity_j="10000" initial_j="10000" max_w="15" voltage="6"/>
+  <computing id="bench_controller" body="bracket" profile="phoxal.virtual.v1"/>
+</component>

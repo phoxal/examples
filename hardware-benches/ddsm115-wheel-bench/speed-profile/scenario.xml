@@ -1,0 +1,8 @@
+<scenario schema="1" version="0.1.0" uid="uid://yuabi7ex4zidbgatlzrgnw4t54" name="DDSM115 · Speed and brake profile">
+  <template path="environment.scene.xml" uid="uid://ykooprya75lytohvsm6zvo2vvy"/>
+  <include id="bench" label="DDSM115 bench" ownership="owned" path="system.xml" placement="fixed" uid="uid://oqyj65iomjcgjctfg7oneh6b5i">
+    <anchor endpoint="primary"/>
+  </include>
+  <program id="speed_and_brake" manifest="tests/speed_and_brake/Cargo.toml" timeout_ns="16000000000"/>
+  <connection id="drive" from="scenario.velocity" to="bench.velocity"/>
+</scenario>

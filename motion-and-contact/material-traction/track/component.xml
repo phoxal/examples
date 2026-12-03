@@ -1,0 +1,4 @@
+<component schema="1" version="0.1.0" uid="uid://42nqb66ofnajjn6xfbjz34vwyu" name="Three-lane asphalt test track" category="Prop" self_collision="off">
+  <include id="geometry" ownership="owned" path="geometry/component.xml"/>
+  <primary child="geometry"/>
+</component>

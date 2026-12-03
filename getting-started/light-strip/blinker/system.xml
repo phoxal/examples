@@ -1,0 +1,7 @@
+<system schema="1" version="0.1.0" uid="uid://yau73hlx35ewfifsxurn7qnxgu" name="Blinker composition">
+  <include id="emitters" label="Emitter strip" path="emitter/component.xml" ownership="owned"/>
+  <primary child="emitters"/>
+  <host component="emitters" computing="controller"/>
+  <behavior id="blinker" path="behaviors/blinker/behavior.xml"/>
+  <connection id="blink_light" from="blinker.light.set" to="emitters.light.set"/>
+</system>

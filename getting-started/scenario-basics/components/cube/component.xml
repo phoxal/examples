@@ -1,0 +1,5 @@
+<component schema="1" version="0.1.0" uid="uid://pu77rhstifbcjlqe34qmp6x7ki" name="Cube geometry">
+  <physical_material id="surface" name="Physical material" density="700" friction="0.7" restitution="0"/>
+  <solid id="body" geometry="box" size="0.1 0.1 0.1" collider="exact" physical_material="surface"/>
+  <primary body="body" />
+</component>

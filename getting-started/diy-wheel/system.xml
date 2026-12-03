@@ -1,0 +1,10 @@
+<system schema="1" version="0.1.0" uid="uid://uefnfd37p5egljwvooz4px4czi" name="DIY Wheel" category="Mechanism" tags="wheel, rotation, encoder">
+  <include id="drive" label="Wheel drive" path="drive/component.xml" ownership="owned"/>
+  <primary child="drive"/>
+  <host component="drive" computing="controller"/>
+  <controller>
+    <export_port port="encoder.state" target="drive.encoder.state"/>
+  </controller>
+  <behavior id="turn" path="behaviors/turn/behavior.xml" fuel_per_callback="1000000"/>
+  <connection id="torque" from="turn.torque" to="drive.torque"/>
+</system>

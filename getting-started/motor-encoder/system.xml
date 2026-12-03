@@ -1,0 +1,12 @@
+<system schema="1" version="0.1.0" uid="uid://sl75fszv7fguxarn4oxkd55o3i" name="Motor and Encoder">
+  <include id="motor" path="component/component.xml" ownership="owned"/>
+  <primary child="motor"/>
+  <host component="motor" computing="controller"/>
+  <controller>
+    <export_port port="health.set_limit" target="motor.health.set_limit"/>
+    <export_port port="health.state" target="motor.health.state"/>
+  </controller>
+  <behavior id="exercise" path="behaviors/exercise/behavior.xml" fuel_per_callback="1000000"/>
+  <connection id="target" from="exercise.motor.velocity" to="motor.motor.velocity"/>
+  <connection id="measurement" from="motor.encoder.state" to="exercise.encoder.state"/>
+</system>

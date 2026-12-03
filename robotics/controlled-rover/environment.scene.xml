@@ -1,0 +1,3 @@
+<scene schema="1" version="0.1.0" uid="uid://7a23reup6bj4hozr5fp2ottfdq" name="Controlled Rover">
+  <environment gravity="0 0 -9.80665" step_ns="2000000" seed="1" ground="true" />
+</scene>

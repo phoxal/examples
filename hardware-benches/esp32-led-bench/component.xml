@@ -1,0 +1,5 @@
+<component schema="1" version="0.1.0" uid="uid://chgvaqhzhjduxfgx3di6zavoky" name="Powered breadboard">
+  <solid id="board" label="Solderless breadboard" geometry="glb" asset="assets/breadboard.glb" scale="0.001" up="+Y" forward="+X" collider="convex" mass="0.035" center="0 0 -0.004" inertia="0.0000038 0.000020 0.000023 0 0 0" color="1 1 1 1"/>
+  <primary body="board"/>
+  <battery id="usb" label="5 V USB bench supply" body="board" capacity_j="150" initial_j="150" max_w="5" voltage="5"/>
+</component>

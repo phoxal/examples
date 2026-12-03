@@ -1,0 +1,8 @@
+<project schema="1" uid="uid://sq2kqem2zici2xxtc5d5krxbbe" name="DIY Wheel rotates and samples its axle Scene" entry="world.scene.xml">
+  <definition path="system.xml"/>
+  <definition path="world.scene.xml"/>
+  <definition path="behaviors/turn/behavior.xml"/>
+  <definition path="drive/component.xml"/>
+  <definition path="environment.scene.xml"/>
+  <definition path="scenario.xml"/>
+</project>

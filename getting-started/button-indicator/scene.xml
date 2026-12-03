@@ -1,0 +1,6 @@
+<scene schema="1" version="0.1.0" uid="uid://bzrwk74nirakhgbkwtz4cued6a" name="Button-controlled indicator">
+  <environment step_ns="2000000" ground="true"/>
+  <include id="panel" label="Indicator panel" path="system.xml" ownership="owned" position="0 0 0.05" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

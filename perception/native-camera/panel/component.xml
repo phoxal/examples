@@ -1,0 +1,4 @@
+<component schema="1" version="0.1.0" uid="uid://4eksxpkozvhnblmeb5fy3e2r64" name="Red optical target">
+  <include id="geometry" ownership="owned" path="geometry/component.xml"/>
+  <primary child="geometry"/>
+</component>

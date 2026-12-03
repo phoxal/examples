@@ -1,0 +1,3 @@
+<scene schema="1" version="0.1.0" uid="uid://r7k5fk357beuphwiu4rjsottaq" name="Dark bench">
+  <environment step_ns="2000000" ground="false" sun_lux="0" ambient_light="28" sky_brightness="0.018" exposure_ev="7.5"/>
+</scene>

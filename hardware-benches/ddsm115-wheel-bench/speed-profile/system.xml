@@ -1,0 +1,10 @@
+<system schema="1" version="0.1.0" uid="uid://oqyj65iomjcgjctfg7oneh6b5i" name="DDSM115 speed profile bench" category="Mechanism">
+  <include id="stand" ownership="owned" path="stand.component.xml"/>
+  <primary child="stand"/>
+  <host component="stand" computing="controller"/>
+  <include ownership="library" dependency="ddsm115" id="hub" label="DDSM115 wheel" position="0 0 0.065" rotation="0.7071067811865475 0 0 0.7071067811865476"/>
+  <attachment id="mounting_joint" label="Mounting joint" a="stand.solid:upright" b="hub.solid:stator" frame_a="0 0 0.065" rotation_a="0.7071067811865475 0 0 0.7071067811865476" geometry_a="789b7a3f5d41818b9994a1103a47ffeb5e55d12d36e9608be69032e99b52d64e" geometry_b="24c39d921914b99eea0dd413c3221f86bf9a602067ed2ce12aa7a29de5055086"/>
+  <controller>
+    <export_port port="velocity" target="hub.motor.velocity"/>
+  </controller>
+</system>

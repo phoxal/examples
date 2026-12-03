@@ -1,0 +1,4 @@
+<component schema="1" version="0.1.0" uid="uid://4sxsjadj6rb3bjigp42singepu" name="Rubber test sled" category="Prop">
+  <include id="geometry" ownership="owned" path="geometry/component.xml"/>
+  <primary child="geometry"/>
+</component>

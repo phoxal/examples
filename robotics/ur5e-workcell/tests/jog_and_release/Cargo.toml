@@ -1,0 +1,11 @@
+[package]
+name = "phoxal-arm-jog-scenario"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+phoxal = { version = "=1.0.0-alpha.1", default-features = false }
+arm = { package = "phoxal-review-arm", git = "https://github.com/phoxal/library.git" }
+
+libm = "0.2"

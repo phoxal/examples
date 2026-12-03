@@ -1,0 +1,6 @@
+<project schema="1" uid="uid://77aowgypnfpuqgcofg5igfvz4m" name="Blinking light strip" entry="scene.xml">
+  <definition path="system.xml"/>
+  <definition path="scene.xml"/>
+  <definition path="behaviors/blinker/behavior.xml"/>
+  <definition path="emitter/component.xml"/>
+</project>

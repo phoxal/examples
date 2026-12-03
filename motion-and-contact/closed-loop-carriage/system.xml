@@ -1,0 +1,5 @@
+<system schema="1" version="0.1.0" uid="uid://6suzxsqo2nbtzagl3jpfbp3vfa" name="Closed-loop carriage" category="Mechanism">
+  <include id="mechanism" ownership="owned" path="component.xml"/>
+  <primary child="mechanism"/>
+  <host component="mechanism" computing="controller"/>
+</system>

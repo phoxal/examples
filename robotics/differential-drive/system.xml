@@ -1,0 +1,30 @@
+<system schema="1" version="0.1.0" uid="uid://dz36rb2klrbkvnhjssztsxxdpm" name="Differential Drive">
+  <include id="frame" ownership="owned" path="component.xml"/>
+  <primary child="frame"/>
+  <host component="electronics" computing="computer"/>
+  <include id="electronics" label="Electronics" path="electronics/component.xml" ownership="owned" position="0 0 0.06"/>
+  <include id="left" label="Left wheel" path="wheel/component.xml" ownership="owned" position="0 0.21 0"/>
+  <include id="right" label="Right wheel" path="wheel/component.xml" ownership="owned" position="0 -0.21 0" rotation="0 0 1 0"/>
+  <attachment id="fit_electronics" label="Electronics attachment" a="frame.solid:chassis" b="electronics.solid:case" frame_a="0 0 0.04" frame_b="0 0 -0.02" collide="false"/>
+  <attachment id="fit_left" label="Left wheel attachment" a="frame.solid:chassis" b="left.solid:housing" frame_a="0 0.18 0" frame_b="0 -0.03 0" collide="false"/>
+  <attachment id="fit_right" label="Right wheel attachment" a="frame.solid:chassis" b="right.solid:housing" frame_a="0 -0.18 0" frame_b="0 -0.03 0" rotation_b="0 0 1 0" collide="false"/>
+  <behavior dependency="differential-motion" id="motion" fuel_per_callback="1000000">
+    <setting name="wheel_radius" measure="cylinder_radius" solid="left.solid:wheel"/>
+    <setting name="track_width" measure="origin_distance" a="left.solid:wheel" b="right.solid:wheel"/>
+    <setting name="maximum_wheel_speed" value="20"/>
+  </behavior>
+  <behavior dependency="differential-odometry" id="odometry" fuel_per_callback="1000000">
+    <setting name="wheel_radius" measure="cylinder_radius" solid="left.solid:wheel"/>
+    <setting name="track_width" measure="origin_distance" a="left.solid:wheel" b="right.solid:wheel"/>
+    <setting name="maximum_wheel_speed" value="20"/>
+  </behavior>
+  <controller>
+    <export_port port="drive" target="motion.drive"/>
+    <export_port port="odometry" target="odometry.estimate"/>
+    <export_port port="left_encoder" target="left.encoder.state"/>
+  </controller>
+  <connection id="drive_left" from="motion.left.velocity" to="left.motor.velocity"/>
+  <connection id="drive_right" from="motion.right.velocity" to="right.motor.velocity"/>
+  <connection id="read_left" from="left.encoder.state" to="odometry.left.state"/>
+  <connection id="read_right" from="right.encoder.state" to="odometry.right.state"/>
+</system>

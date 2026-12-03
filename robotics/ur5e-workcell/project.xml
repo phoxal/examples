@@ -1,0 +1,9 @@
+<project schema="1" uid="uid://ugc57g7wwreophtmee3tzpco7e" name="UR5e interface review" entry="scene.xml">
+  <definition path="system.xml"/>
+  <definition path="scene.xml"/>
+  <definition path="environment.scene.xml"/>
+  <definition path="scenario.xml"/>
+  <library release="v0.1.0" commit="741c491df9feb9c0f8b9f60ce78bc9318c3ec76e">
+    <dependency id="ur5e-arm" uid="uid://tqcav7qrwbd5fcvoujoyytlidu"/>
+  </library>
+</project>

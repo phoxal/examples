@@ -1,0 +1,7 @@
+<scenario schema="1" version="0.1.0" uid="uid://krsmll7p3jc2nj3h3t7tibrpqa" name="Blue LED blinks on, off and on">
+  <template path="environment.scene.xml" uid="uid://r7k5fk357beuphwiu4rjsottaq"/>
+  <include id="board" label="GPIO LED bench" ownership="owned" path="system.xml" position="0 0 0.012" rotation="0 0 1 0" placement="fixed" uid="uid://m5tnukv54rhqji5rebidm4x66m">
+    <anchor endpoint="primary"/>
+  </include>
+  <program id="blink" manifest="tests/blink/Cargo.toml" timeout_ns="2800000000"/>
+</scenario>

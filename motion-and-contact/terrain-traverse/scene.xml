@@ -1,0 +1,7 @@
+<scene schema="1" version="0.1.0" uid="uid://m3da2a5iqrharmeyvt4qgekypm" name="Rolling across a continuous pitch ramp">
+  <environment ground="false"/>
+  <include ownership="library" dependency="continuous-ramp" id="terrain" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+  <include ownership="library" dependency="skf-608-2z" id="bearing" position="0.1 0 0.147" rotation="0.7071067811865475 0 0 0.7071067811865476"/>
+</scene>

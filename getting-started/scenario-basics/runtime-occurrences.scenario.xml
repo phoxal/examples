@@ -1,0 +1,6 @@
+<scenario schema="1" version="0.1.0" uid="uid://fhe6sy7wbngxnvqthpp4qyo44y" name="Passive runtime occurrences">
+  <template path="environment.scene.xml" uid="uid://jlzmemwjbrnbtesk7ho7x4jqle" step_ns="10000000"/>
+  <include id="cube" ownership="owned" path="system.xml" position="0 0 0.6" placement="free" uid="uid://5xznrh2synb5jnc4vguhojdpha"/>
+  <spawn_template id="parcel" path="parcel/component.xml" uid="uid://naly7ynisncajidttvfvot6rqu"/>
+  <program id="runtime_occurrences" manifest="tests/runtime_occurrences/Cargo.toml" timeout_ns="15000000000"/>
+</scenario>

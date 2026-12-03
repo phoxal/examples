@@ -1,0 +1,4 @@
+<project schema="1" uid="uid://vuccyfrkyg7aaxm4dt4jtbm3zi" name="Drop obstacle" entry="system.xml">
+  <definition path="system.xml"/>
+  <definition path="component.xml"/>
+</project>

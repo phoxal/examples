@@ -1,0 +1,7 @@
+<scenario schema="1" version="0.1.0" uid="uid://ua3yyk6ny5dknl5x3lmed5dgvi" name="Blue LED · Cast Shadow">
+  <template path="shadow/environment.scene.xml" uid="uid://qtso5bwg6npihlzxor3e5aaqq4"/>
+  <include id="board" label="ESP32 LED bench" ownership="owned" path="system.xml" uid="uid://g53xo53xo53xo53xo53xo53xo4" position="0 0 0.012" rotation="0 0 1 0" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+  <program id="shadow" manifest="tests/shadow/Cargo.toml" timeout_ns="2600000000"/>
+</scenario>

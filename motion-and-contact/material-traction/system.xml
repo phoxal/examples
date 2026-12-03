@@ -1,0 +1,4 @@
+<system schema="1" uid="uid://zslooi4pmfn5tn2t6siklkmykm" version="0.1.0" name="Dry asphalt sled">
+  <include id="sled" path="sled/component.xml" ownership="owned" uid="uid://4sxsjadj6rb3bjigp42singepu"/>
+  <primary child="sled"/>
+</system>

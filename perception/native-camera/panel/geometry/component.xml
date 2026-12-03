@@ -1,0 +1,4 @@
+<component schema="1" version="0.1.0" uid="uid://kvhen3izwvhsznhqnxxqlq2piy" name="Red optical target geometry">
+  <solid id="panel" geometry="box" size="0.7 0.7 0.1" color="1 0 0 1"/>
+  <primary body="panel"/>
+</component>

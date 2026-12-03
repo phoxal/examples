@@ -1,0 +1,11 @@
+<component schema="1" version="0.1.0" uid="uid://yicacvvvebg6npw3kgv5ssnfre" name="Three-lane asphalt test track geometry" self_collision="off">
+  <physical_material id="dry_asphalt" name="Asphalt - Dry" density="2300" friction="0.90" provenance="Illustrative traction fixture"/>
+  <physical_material id="wet_asphalt" name="Asphalt - Wet" density="2300" friction="0.35" provenance="Illustrative traction fixture"/>
+  <physical_material id="icy_asphalt" name="Asphalt - Icy" density="2300" friction="0.03" provenance="Illustrative traction fixture"/>
+  <solid id="dry" label="Asphalt - Dry" geometry="box" size="4 0.45 0.05" position="0 -0.6 0" rotation="0 0.29237170472273677 0 0.9563047559630354" physical_material="dry_asphalt" color="0.25 0.29 0.32 1"/>
+  <solid id="wet" label="Asphalt - Wet" geometry="box" size="4 0.45 0.05" rotation="0 0.29237170472273677 0 0.9563047559630354" physical_material="wet_asphalt" color="0.20 0.32 0.42 1"/>
+  <solid id="icy" label="Asphalt - Icy" geometry="box" size="4 0.45 0.05" position="0 0.6 0" rotation="0 0.29237170472273677 0 0.9563047559630354" physical_material="icy_asphalt" color="0.59 0.75 0.82 1"/>
+  <joint id="dry_to_wet" kind="fixed" a="dry" b="wet" frame_a="0 0.6 0" collide="false"/>
+  <joint id="wet_to_icy" kind="fixed" a="wet" b="icy" frame_a="0 0.6 0" collide="false"/>
+  <primary body="wet"/>
+</component>

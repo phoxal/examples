@@ -1,0 +1,6 @@
+<scene schema="1" version="0.1.0" uid="uid://auazwgekfviajkdiyub46yjmtm" name="UR5e interface review">
+  <environment gravity="0 0 -9.80665" step_ns="2000000" seed="17" ground="true" />
+  <include id="pedestal" label="Bench pedestal" ownership="external" path="pedestal/project.xml" uid="uid://ftgmj2hc4veq7f7gtmjaeeih3a" position="0 0 0.35" placement="fixed">
+    <anchor endpoint="primary" />
+  </include>
+</scene>

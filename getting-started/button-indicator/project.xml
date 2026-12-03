@@ -1,0 +1,8 @@
+<project schema="1" uid="uid://ketrr25qtfjsferqku6zegdtha" name="Button-controlled indicator" entry="scene.xml">
+  <definition path="system.xml"/>
+  <definition path="scene.xml"/>
+  <definition path="behaviors/indicator/behavior.xml"/>
+  <definition path="component/component.xml"/>
+  <definition path="environment.scene.xml"/>
+  <definition path="scenario.xml"/>
+</project>

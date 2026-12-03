@@ -1,0 +1,4 @@
+<system schema="1" version="0.1.0" uid="uid://ftgmj2hc4veq7f7gtmjaeeih3a" name="Bench pedestal">
+  <include id="geometry" ownership="owned" path="component.xml"/>
+  <primary child="geometry"/>
+</system>

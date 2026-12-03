@@ -1,0 +1,9 @@
+<scene schema="1" version="0.1.0" uid="uid://we3vatt3yneutl4pzlz2mroymq" name="Native camera target detection">
+  <environment gravity="0 0 0" ground="false" step_ns="2000000"/>
+  <include id="bench" path="system.xml" ownership="owned" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+  <include id="target" path="panel/component.xml" ownership="owned" placement="fixed" position="0 0 2">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

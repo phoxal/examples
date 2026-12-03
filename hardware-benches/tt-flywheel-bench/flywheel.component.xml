@@ -1,0 +1,4 @@
+<component schema="1" version="0.1.0" uid="uid://soo3wyimvra53lqanzvuzvj4du" name="Flywheel load">
+  <solid id="flywheel" label="Flywheel load" geometry="glb" asset="assets/flywheel.glb" scale="0.001" up="+Y" forward="+X" collider="convex" position="0.012 -0.021 0.032" rotation="0.7071067811865475 0 0 0.7071067811865476" mass="0.028" center="0 0 0" inertia="0.0000027 0.0000027 0.0000051 0 0 0" color="1 1 1 1"/>
+  <primary body="flywheel"/>
+</component>

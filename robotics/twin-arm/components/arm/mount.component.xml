@@ -1,0 +1,4 @@
+<component schema="1" version="0.1.0" uid="uid://2iyddhcvsrgapcmz643nxhttr4" name="Shoulder mount">
+  <solid id="base" geometry="box" size="0.09 0.07 0.03" color="0.28 0.34 0.39 1"/>
+  <primary body="base"/>
+</component>

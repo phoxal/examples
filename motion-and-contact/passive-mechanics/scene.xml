@@ -1,0 +1,6 @@
+<scene schema="1" version="0.1.0" uid="uid://2bvtoaklbfeoxh2jjscvw5vh5u" name="Spring carriage">
+  <environment gravity="0 0 0" ground="false" solver="high" step_ns="2000000" seed="7"/>
+  <include id="carriage" ownership="owned" path="system.xml" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

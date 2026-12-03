@@ -1,0 +1,8 @@
+<scenario schema="1" version="0.1.0" uid="uid://wt5boj2d6vhhxkvj2zdfhbm3du" name="DDSM115 · Spin, measure and coast">
+  <template path="environment.scene.xml" uid="uid://m3bn7knr3riihp3sxmnjeseese"/>
+  <include id="bench" label="DDSM115 bench" ownership="owned" path="system.xml" placement="fixed" uid="uid://ltdakkozvrhyln6clsvxcdxeiy">
+    <anchor endpoint="primary"/>
+  </include>
+  <program id="spin_measure_coast" manifest="tests/spin_measure_coast/Cargo.toml" timeout_ns="3000000000"/>
+  <connection id="shaft_feedback" from="bench.encoder.state" to="scenario.encoder.state"/>
+</scenario>

@@ -1,0 +1,6 @@
+<scene schema="1" version="0.1.0" uid="uid://bicoafdg6vb6bop6tzat3clw5y" name="Motor and Encoder">
+  <environment step_ns="2000000" ground="true"/>
+  <include id="bench" path="system.xml" ownership="owned" position="0 0 0.23" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

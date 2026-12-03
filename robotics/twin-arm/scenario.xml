@@ -1,0 +1,7 @@
+<scenario schema="1" version="0.1.0" uid="uid://la7hhcvvabcmdnzb4jga6ztmvm" name="Twin arms move independently">
+  <template path="environment.scene.xml" uid="uid://frmdb235pjfz3neaxbzkql44bm"/>
+  <include id="rig" path="system.xml" ownership="owned" placement="fixed" uid="uid://3xlys2ygpbc75hkjftvhrb5uzm">
+    <anchor endpoint="primary"/>
+  </include>
+  <program id="independent_shoulders" manifest="tests/independent_shoulders/Cargo.toml" timeout_ns="1000000000"/>
+</scenario>

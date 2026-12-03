@@ -1,0 +1,4 @@
+<component schema="1" version="0.1.0" uid="uid://qhgx6wxavbfllhhbik6sbsvbwa" name="Linux GPIO Host">
+  <computing id="cpu" label="Application Host" profile="phoxal.virtual.v1" os="linux" arch="armv7" environment="raspbian-trixie" rust_target="armv7-unknown-linux-gnueabihf"/>
+  <interface id="gpio" kind="gpio" host="cpu"/>
+</component>

@@ -1,0 +1,19 @@
+<component schema="1" version="0.1.0" uid="uid://fo4cpg6hkrh65i33hxflfrsyhi" name="Wheel drive">
+  <physical_material id="surface" name="Physical material" density="810" friction="0.7" restitution="0"/>
+  <physical_material id="surface_2" name="Physical material 2" density="570" friction="0.7" restitution="0"/>
+  <solid id="chassis" geometry="box" size="0.13 0.09 0.055" color="0.37 0.42 0.48 1" physical_material="surface"/>
+  <solid id="wheel" geometry="cylinder" radius="0.072" length="0.022" position="0 0.072 0" rotation="0.707106781187 0 0 0.707106781187" color="0.18 0.23 0.26 1" physical_material="surface_2"/>
+  <joint id="axle" kind="rotational" a="chassis" b="wheel" frame_a="0 0.072 0" rotation_a="0.707106781187 0 0 0.707106781187" axis="0 0 1">
+    <actuation max_torque="0.15" max_speed="12" idle_w="0.1" max_w="4"/>
+    <encoder period_ns="10000000" freshness_ns="30000000" resolution="0.001" power_w="0.03"/>
+    <brake damping="0.009" max_torque="0.12"/>
+  </joint>
+  <primary body="chassis"/>
+  <battery id="supply" body="chassis" voltage="12" max_w="14" capacity_j="10000" initial_j="10000"/>
+  <computing id="controller" body="chassis" profile="phoxal.virtual.v1"/>
+  <driver manifest="driver/Cargo.toml" tick_ns="10000000" memory_bytes="131072" fuel_per_callback="1000000"/>
+  <simulation>
+    <custom_port port="torque"/>
+    <map_rotational_encoder port="encoder.state" target="axle"/>
+  </simulation>
+</component>

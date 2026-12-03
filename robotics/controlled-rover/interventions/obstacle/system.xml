@@ -1,0 +1,4 @@
+<system schema="1" version="0.1.0" uid="uid://wzxehhdqhnhn3icibe7iedvxqm" name="Drop obstacle">
+  <include id="geometry" ownership="owned" path="component.xml"/>
+  <primary child="geometry"/>
+</system>

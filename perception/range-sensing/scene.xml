@@ -1,0 +1,9 @@
+<scene schema="1" version="0.1.0" uid="uid://mwgu76c6lzesnbfobs76cy46sq" name="Perception calibration bench">
+  <environment gravity="0 0 0" ground="false" seed="7"/>
+  <include ownership="library" dependency="perception-bench" id="bench" position="0 0 0.28" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+  <include ownership="library" dependency="optical-test-target" id="target" position="2 0 0.33" rotation="0 0 1 0" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

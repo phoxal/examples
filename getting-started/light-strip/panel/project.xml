@@ -1,0 +1,7 @@
+<project schema="1" uid="uid://2dqwszdivg2u3t64k74hvvam3m" name="Light panel" entry="scene.xml">
+  <definition path="system.xml"/>
+  <definition path="scene.xml"/>
+  <definition path="emitter/component.xml"/>
+  <definition path="environment.scene.xml"/>
+  <definition path="scenario.xml"/>
+</project>

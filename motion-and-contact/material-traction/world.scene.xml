@@ -1,0 +1,9 @@
+<scene schema="1" version="0.1.0" uid="uid://ecfaj3udyzb7vi4gj4rne6snwm" name="Asphalt traction Scene">
+  <environment ground="false" step_ns="2000000" seed="7"/>
+  <include id="track" label="Asphalt track" ownership="owned" path="track/component.xml" position="0 0 1.8" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+  <include id="dry" label="Dry asphalt sled" ownership="owned" path="sled/component.xml" position="0.02348610194577137 -0.6 1.8348195780473118" rotation="0 0.29237170472273677 0 0.9563047559630354"/>
+  <include id="wet" label="Wet asphalt sled" ownership="owned" path="sled/component.xml" position="0.02348610194577137 0 1.8348195780473118" rotation="0 0.29237170472273677 0 0.9563047559630354"/>
+  <include id="icy" label="Icy asphalt sled" ownership="owned" path="sled/component.xml" position="0.02348610194577137 0.6 1.8348195780473118" rotation="0 0.29237170472273677 0 0.9563047559630354"/>
+</scene>

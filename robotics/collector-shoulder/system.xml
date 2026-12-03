@@ -1,0 +1,20 @@
+<system schema="1" version="0.1.0" uid="uid://bhdxoe7oxhmjgzcd6ad3xeg2me" name="Collector shoulder bench" category="Robotics" tags="collector, shoulder, swing arm">
+  <include id="stand" label="Powered bench" ownership="owned" path="stand.component.xml"/>
+  <include ownership="library" dependency="collector-arm" id="arm" label="Collector arm" position="0 0 0.1525"/>
+  <primary child="stand"/>
+  <host component="stand" computing="computer"/>
+  <attachment id="shoulder_mount" label="Shoulder mount" a="stand.solid:deck" b="arm.shoulder.solid:housing" frame_a="0 0 0.0325" collide="false"/>
+  <behavior dependency="joint-position" id="position">
+    <setting name="gain_per_s" value="7"/>
+    <setting name="maximum_speed" value="1.6"/>
+    <setting name="minimum_position" value="-1"/>
+    <setting name="maximum_position" value="1"/>
+    <setting name="maximum_feedback_age_ns" value="30000000"/>
+  </behavior>
+  <connection id="velocity" from="position.motor.velocity" to="arm/shoulder.motor.velocity"/>
+  <connection id="feedback" from="arm/shoulder.encoder.state" to="position.encoder.state"/>
+  <controller>
+    <export_port port="target" target="position.target"/>
+    <export_port port="encoder" target="arm/shoulder.encoder.state"/>
+  </controller>
+</system>

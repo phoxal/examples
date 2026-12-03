@@ -1,0 +1,9 @@
+<scenario schema="1" version="0.1.0" uid="uid://xmc2wjdpmkypvzdbtcmniecm2u" name="UR5e interface review">
+  <template path="environment.scene.xml" uid="uid://auazwgekfviajkdiyub46yjmtm"/>
+  <include id="cell" label="UR5e arm" ownership="owned" path="system.xml" uid="uid://2qyb4cey3zctdf5k45mcu72ley" placement="fixed" position="0 0 0.7">
+    <anchor endpoint="primary"/>
+  </include>
+  <program id="jog_and_release" manifest="tests/jog_and_release/Cargo.toml" timeout_ns="6000000000" />
+  <connection id="command_arm" from="scenario.motion" to="cell.motion"/>
+  <connection id="observe_target" from="cell.target" to="scenario.target"/>
+</scenario>

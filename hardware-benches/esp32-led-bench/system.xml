@@ -1,0 +1,11 @@
+<system schema="1" version="0.1.0" uid="uid://g53xo53xo53xo53xo53xo53xo4" name="ESP32 Blue LED Bench" category="Fixture">
+  <include id="breadboard" ownership="owned" path="component.xml"/>
+  <primary child="breadboard"/>
+  <host component="esp32" computing="controller"/>
+  <include ownership="library" dependency="blue-led" id="indicator" position="0.03302 -0.0127 0" rotation="0 0 1 0"/>
+  <include ownership="library" dependency="esp32-devkitc-v4" id="esp32" position="-0.02921 0.01524 0.00255" rotation="0 0 -0.707106781187 0.707106781187"/>
+  <attachment id="indicator_mount" a="breadboard.solid:board" b="indicator.solid:package" frame_a="0.03302 -0.0127 0" rotation_a="0 0 1 0" collide="false" geometry_a="3f87e932b805fea795617d204106db29eb41efbe6f431007f6a6da2f0be85ed6" geometry_b="593dbf6f009a03f0226bdd9a09d225d44032fffde0095e51ab32ef41ef273476"/>
+  <attachment id="devkit_mount" a="breadboard.solid:board" b="esp32.solid:board" frame_a="-0.02921 0.01524 0.00255" rotation_a="0 0 -0.707106781187 0.707106781187" collide="false" geometry_a="3f87e932b805fea795617d204106db29eb41efbe6f431007f6a6da2f0be85ed6" geometry_b="f160721d1408c4b4ffcce14593eed3cb24793ae66504ef6909ad22b7ee9accb9"/>
+  <behavior dependency="blink" id="blink" fuel_per_callback="2000000"/>
+  <connection id="blink_indicator" from="blink.light.set" to="indicator.light.set"/>
+</system>

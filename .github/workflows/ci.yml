@@ -1,0 +1,38 @@
+name: Validate Examples
+
+on:
+  workflow_dispatch:
+    inputs:
+      studio-release:
+        description: Studio release tag containing the compatible Apple silicon app
+        required: true
+        type: string
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  projects:
+    if: inputs.studio-release != '' || vars.PHOXAL_STUDIO_RELEASE != ''
+    runs-on: macos-15
+    env:
+      STUDIO_RELEASE: ${{ inputs.studio-release || vars.PHOXAL_STUDIO_RELEASE }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Download Studio
+        run: |
+          gh release download --repo phoxal/studio --pattern Phoxal-Studio-macos-arm64.zip \
+            --dir "$RUNNER_TEMP" -- "$STUDIO_RELEASE"
+          ditto -x -k "$RUNNER_TEMP/Phoxal-Studio-macos-arm64.zip" "$RUNNER_TEMP"
+      - name: Validate saved Projects with the bundled Library
+        run: |
+          export PHOXAL_STATE_DIR="$RUNNER_TEMP/phoxal-state"
+          export PHOXAL_LIBRARY_CACHE="$RUNNER_TEMP/phoxal-library-cache"
+          export PHOXAL_STUDIO="$RUNNER_TEMP/Phoxal.app/Contents/MacOS/phoxal-studio"
+          sh .github/check-projects.sh

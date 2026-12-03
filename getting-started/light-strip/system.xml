@@ -1,0 +1,8 @@
+<system schema="1" version="0.1.0" uid="uid://h27qso77mrgw5d74q3ybrkyqia" name="Three-emitter light strip">
+  <include id="emitters" label="Emitter strip" path="emitter/component.xml" ownership="owned"/>
+  <primary child="emitters"/>
+  <host component="emitters" computing="controller"/>
+  <controller>
+    <export_port port="set" target="emitters.light.set"/>
+  </controller>
+</system>

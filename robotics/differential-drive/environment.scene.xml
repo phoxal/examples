@@ -1,0 +1,6 @@
+<scene schema="1" version="0.1.0" uid="uid://uqq2djuf7bi2nkcsgsretstv3q" name="Differential Drive">
+  <environment step_ns="2000000" ground="true"/>
+  <include id="barrier" label="Barrier" path="barrier/component.xml" ownership="owned" position="0.94 0 0.1" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

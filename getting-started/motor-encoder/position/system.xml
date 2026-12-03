@@ -1,0 +1,18 @@
+<system schema="1" version="0.1.0" uid="uid://co4wn7fjjvedlku7n3iikif6oq" name="Motor Joint Position">
+  <include id="motor" path="component/component.xml" ownership="owned"/>
+  <primary child="motor"/>
+  <host component="motor" computing="controller"/>
+  <behavior dependency="joint-position" id="position" fuel_per_callback="1000000">
+    <setting name="gain_per_s" value="8"/>
+    <setting name="maximum_speed" value="4"/>
+    <setting name="minimum_position" value="-1"/>
+    <setting name="maximum_position" value="1"/>
+    <setting name="maximum_feedback_age_ns" value="18000000"/>
+  </behavior>
+  <connection id="velocity" from="position.motor.velocity" to="motor.motor.velocity"/>
+  <connection id="feedback" from="motor.encoder.state" to="position.encoder.state"/>
+  <controller>
+    <export_port port="target" target="position.target"/>
+    <export_port port="encoder" target="motor.encoder.state"/>
+  </controller>
+</system>

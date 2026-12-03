@@ -1,0 +1,7 @@
+<scenario schema="1" version="0.1.0" uid="uid://zmnusixxsawodz2kvcnxrh62qu" name="Blue LED · Dark Bench">
+  <template path="environment.scene.xml" uid="uid://bovjubeakrn25joughe7qcs6zq"/>
+  <include id="board" label="ESP32 LED bench" ownership="owned" path="system.xml" position="0 0 0.012" rotation="0 0 1 0" placement="fixed" uid="uid://g53xo53xo53xo53xo53xo53xo4">
+    <anchor endpoint="primary"/>
+  </include>
+  <program id="blink" manifest="tests/blink/Cargo.toml" timeout_ns="2800000000"/>
+</scenario>

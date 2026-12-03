@@ -1,0 +1,7 @@
+<scenario schema="1" version="0.1.0" uid="uid://r2lsuj7x6needhqllenok2mry4" name="The indicator follows the physical button">
+  <template path="environment.scene.xml" uid="uid://lpev5dagkvkz3jubb3f6cpbkge"/>
+  <include id="panel" label="Indicator panel" path="system.xml" ownership="owned" position="0 0 0.05" placement="fixed" uid="uid://bra2hgudabeqhfg42yo766b2ji">
+    <anchor endpoint="primary"/>
+  </include>
+  <program id="press_and_release" manifest="tests/press_and_release/Cargo.toml" timeout_ns="1000000000"/>
+</scenario>

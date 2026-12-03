@@ -1,0 +1,4 @@
+<component schema="1" version="0.1.0" uid="uid://oyesvrnm2rggzib6oxehu7tbme" name="Barrier geometry">
+  <solid id="wall" geometry="box" size="0.08 1.1 0.2" color="0.67 0.43 0.28 1"/>
+  <primary body="wall"/>
+</component>

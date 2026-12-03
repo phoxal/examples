@@ -1,0 +1,6 @@
+<scene schema="1" version="0.1.0" uid="uid://3seigydg2ng2taqf5xld4mpdni" name="Grip and lift a rigid egg Scene">
+  <include ownership="library" dependency="ur5e-electric" id="cell" position="0 0 0.7" placement="fixed"><anchor endpoint="primary"/></include>
+  <include ownership="library" dependency="table" id="table" position="-0.58 -0.14 0.29" placement="fixed"><anchor endpoint="primary"/></include>
+  <include ownership="library" dependency="conveyor" id="conveyor" position="-0.65 0.55 0.9" placement="fixed"><anchor endpoint="primary"/></include>
+  <include ownership="library" dependency="egg" id="egg" position="-0.4919 -0.1333 1.119"/>
+</scene>

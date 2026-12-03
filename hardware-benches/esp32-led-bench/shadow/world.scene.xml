@@ -1,0 +1,4 @@
+<scene schema="1" version="0.1.0" uid="uid://yvz7ajvornfrdejyhpbhgh65z4" name="Blue LED · Cast Shadow Scene">
+  <environment step_ns="2000000" ground="false" sun_lux="0" ambient_light="4" sky_brightness="0.018" exposure_ev="7.5"/>
+  <include id="board" label="ESP32 LED bench" ownership="external" path="../system.xml" uid="uid://g53xo53xo53xo53xo53xo53xo4" position="0 0 0.012" rotation="0 0 1 0" placement="fixed"><anchor endpoint="primary"/></include>
+</scene>

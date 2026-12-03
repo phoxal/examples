@@ -1,0 +1,5 @@
+<scenario schema="1" version="0.1.0" uid="uid://ee6kz6whyneopj6k6bquudc7ku" name="Scenario basics">
+  <template path="environment.scene.xml" uid="uid://jlzmemwjbrnbtesk7ho7x4jqle"/>
+  <include id="cube" ownership="owned" path="system.xml" position="0 0 0.6" placement="free" uid="uid://5xznrh2synb5jnc4vguhojdpha"/>
+  <program id="settle" manifest="tests/settle/Cargo.toml" timeout_ns="2000000000" />
+</scenario>

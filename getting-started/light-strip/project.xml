@@ -1,0 +1,5 @@
+<project schema="1" uid="uid://ngem6gxbxyahbhsyl6zux7v5oa" name="Three-emitter light strip" entry="scene.xml">
+  <definition path="system.xml"/>
+  <definition path="scene.xml"/>
+  <definition path="emitter/component.xml"/>
+</project>

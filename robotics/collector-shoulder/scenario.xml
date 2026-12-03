@@ -1,0 +1,9 @@
+<scenario schema="1" version="0.1.0" uid="uid://xpy4z5kvujja7noaok3keuv6s4" name="Collector shoulder">
+  <template path="environment.scene.xml" uid="uid://ru3cpqi35lyrdq5ipts7dwnsum"/>
+  <include id="bench" label="Collector shoulder bench" path="system.xml" ownership="owned" placement="fixed" uid="uid://bhdxoe7oxhmjgzcd6ad3xeg2me">
+    <anchor endpoint="primary"/>
+  </include>
+  <program id="shoulder_position" manifest="tests/shoulder_position/Cargo.toml" timeout_ns="4000000000"/>
+  <connection id="target" from="scenario.target" to="bench.target"/>
+  <connection id="encoder" from="bench.encoder" to="scenario.encoder"/>
+</scenario>

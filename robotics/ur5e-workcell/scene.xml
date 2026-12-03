@@ -1,0 +1,9 @@
+<scene schema="1" version="0.1.0" uid="uid://borkpyxqfjc3jlsgajq6vn3744" name="UR5e interface review">
+  <environment gravity="0 0 -9.80665" step_ns="2000000" seed="17" ground="true" />
+  <include id="pedestal" label="Bench pedestal" ownership="external" path="pedestal/project.xml" uid="uid://ftgmj2hc4veq7f7gtmjaeeih3a" position="0 0 0.35" placement="fixed">
+    <anchor endpoint="primary" />
+  </include>
+  <include id="cell" label="UR5e arm" ownership="owned" path="system.xml" uid="uid://2qyb4cey3zctdf5k45mcu72ley" placement="fixed" position="0 0 0.7">
+    <anchor endpoint="primary" />
+  </include>
+</scene>

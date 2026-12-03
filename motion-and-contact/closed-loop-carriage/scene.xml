@@ -1,0 +1,6 @@
+<scene schema="1" version="0.1.0" uid="uid://7nq347gqvrglzb3l4of7oq3rva" name="Closed-loop carriage bench">
+  <environment gravity="0 0 0" ground="false"/>
+  <include id="carriage" ownership="owned" path="system.xml" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

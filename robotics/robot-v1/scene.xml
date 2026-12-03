@@ -1,0 +1,4 @@
+<scene schema="1" version="0.1.0" uid="uid://ti2nv7kpb3i3vfxtt24zj34jra" name="Robot V1 neutral ground trial">
+  <environment ground="true" gravity="0 0 -9.80665" step_ns="500000"/>
+  <include ownership="library" dependency="robot-v1" id="robot" position="0 0 0.09" placement="free"/>
+</scene>

@@ -1,0 +1,10 @@
+[package]
+name = "phoxal-native-camera-scenario"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+phoxal = { version = "=1.0.0-alpha.1", default-features = false }
+reserve = { package = "phoxal-battery-reserve", git = "https://github.com/phoxal/library.git" }
+obstacle = { package = "phoxal-depth-obstacle", git = "https://github.com/phoxal/library.git" }

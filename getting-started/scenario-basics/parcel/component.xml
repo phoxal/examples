@@ -1,0 +1,5 @@
+<component schema="1" version="0.1.0" uid="uid://naly7ynisncajidttvfvot6rqu" name="Parcel">
+  <physical_material id="cardboard" name="Cardboard" density="700" friction="0.7" restitution="0"/>
+  <solid id="case" label="Parcel" geometry="box" size="0.1 0.1 0.1" collider="exact" physical_material="cardboard" color="0.68 0.46 0.25 1"/>
+  <primary body="case"/>
+</component>

@@ -1,0 +1,6 @@
+<scene schema="1" version="0.1.0" uid="uid://ny22ipdsvvhh5l5uwjq6l76qti" name="Motor Joint Position">
+  <environment step_ns="2000000" ground="true"/>
+  <include id="bench" path="system.xml" ownership="owned" position="0 0 0.23" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

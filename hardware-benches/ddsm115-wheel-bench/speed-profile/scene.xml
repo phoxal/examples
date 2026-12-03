@@ -1,0 +1,6 @@
+<scene schema="1" version="0.1.0" uid="uid://tu4cugcdq5dhzotpp3epw3dxae" name="DDSM115 · Speed and brake profile Scene">
+  <environment step_ns="2000000" ground="false" sun_azimuth_deg="-122" sun_elevation_deg="48" sun_lux="1800" ambient_light="175" sky_brightness="0.32" exposure_ev="8.7"/>
+  <include id="bench" label="DDSM115 bench" ownership="owned" path="system.xml" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

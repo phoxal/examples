@@ -1,0 +1,9 @@
+<scenario schema="1" version="0.1.0" uid="uid://qtaxdcv7bvfq5ockkjqyjhpwca" name="Motor velocity, expiry and braking">
+  <template path="environment.scene.xml" uid="uid://w7royphphbjy7cigbfzgti3jme"/>
+  <include id="bench" path="system.xml" ownership="owned" position="0 0 0.23" placement="fixed" uid="uid://sl75fszv7fguxarn4oxkd55o3i">
+    <anchor endpoint="primary"/>
+  </include>
+  <program id="motor_response" manifest="tests/motor_response/Cargo.toml" timeout_ns="600000000"/>
+  <connection id="limit" from="scenario.set_limit" to="bench.health.set_limit"/>
+  <connection id="status" from="bench.health.state" to="scenario.status"/>
+</scenario>

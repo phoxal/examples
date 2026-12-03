@@ -1,0 +1,8 @@
+<project schema="1" uid="uid://px2dyg4hraklreb7pag2fipkoi" name="Motor and Encoder" entry="scene.xml">
+  <definition path="system.xml"/>
+  <definition path="scene.xml"/>
+  <definition path="behaviors/exercise/behavior.xml"/>
+  <definition path="component/component.xml"/>
+  <definition path="environment.scene.xml"/>
+  <definition path="scenario.xml"/>
+</project>

@@ -1,0 +1,5 @@
+<component schema="1" version="0.1.0" uid="uid://p54bjby26zd7zf7a4qrzc7javq" name="Drop obstacle geometry">
+  <physical_material id="surface" name="Physical material" density="400" friction="0.7" restitution="0"/>
+  <solid id="body" geometry="box" size="0.06 0.06 0.06" color="0.8 0.6 0.1 1" physical_material="surface"/>
+  <primary body="body" />
+</component>

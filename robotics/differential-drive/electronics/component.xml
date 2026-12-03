@@ -1,0 +1,6 @@
+<component schema="1" version="0.1.0" uid="uid://6ywsakue3zaanl3kepsdthl2l4" name="Power and computing">
+  <solid id="case" geometry="box" size="0.15 0.1 0.04" color="0.79 0.46 0.16 1"/>
+  <primary body="case"/>
+  <battery id="cell" body="case" capacity_j="36000" initial_j="36000" max_w="60" voltage="12"/>
+  <computing id="computer" body="case" profile="phoxal.virtual.v1"/>
+</component>

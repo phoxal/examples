@@ -1,0 +1,8 @@
+<system schema="1" version="0.1.0" uid="uid://bra2hgudabeqhfg42yo766b2ji" name="Button-controlled indicator">
+  <include id="controls" label="Button and indicator" path="component/component.xml" ownership="owned"/>
+  <primary child="controls"/>
+  <host component="controls" computing="controller"/>
+  <behavior id="indicator" path="behaviors/indicator/behavior.xml" fuel_per_callback="1000000"/>
+  <connection id="observe_button" from="controls.button.pressed" to="indicator.button.pressed"/>
+  <connection id="set_indicator" from="indicator.light.set" to="controls.light.set"/>
+</system>

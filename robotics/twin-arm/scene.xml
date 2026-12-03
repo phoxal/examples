@@ -1,0 +1,6 @@
+<scene schema="1" version="0.1.0" uid="uid://ncxzhnnjbzac5axgzk5x5b6rre" name="Twin articulated arms bench">
+  <environment gravity="0 0 0" ground="false" step_ns="2000000"/>
+  <include id="rig" path="system.xml" ownership="owned" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

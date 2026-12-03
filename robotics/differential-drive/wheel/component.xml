@@ -1,0 +1,20 @@
+<component schema="1" version="0.1.0" uid="uid://e7pvo4qs3rg5pohh627zpkyvhi" name="Motor and wheel">
+  <physical_material id="motor_material" name="Composite motor enclosure" density="1500" friction="0.7" restitution="0"/>
+  <physical_material id="tread" name="Rubber-clad wheel" density="700" friction="0.9" restitution="0"/>
+  <solid id="housing" geometry="box" size="0.08 0.022 0.06" color="0.73 0.77 0.79 1" collider="exact" physical_material="motor_material"/>
+  <solid id="wheel" geometry="cylinder" radius="0.07" length="0.014" position="0 0.02 0" rotation="0.7071067811865475 0 0 0.7071067811865476" collider="exact" color="0.13 0.17 0.19 1" physical_material="tread"/>
+  <joint id="axle" label="Wheel axle" kind="rotational" a="housing" b="wheel" frame_a="0 0.02 0" rotation_b="-0.7071067811865475 0 0 0.7071067811865476" axis="0 1 0">
+    <actuation max_torque="2" max_speed="20" idle_w="0.1" max_w="20">
+      <servo velocity_gain="1.2" position_gain="4"/>
+    </actuation>
+    <encoder period_ns="10000000" freshness_ns="28000000" resolution="0.0001" power_w="0.1">
+      <measurement delay_ns="2000000"/>
+    </encoder>
+  </joint>
+  <primary body="housing"/>
+  <driver manifest="driver/Cargo.toml" tick_ns="10000000" memory_bytes="131072" fuel_per_callback="1000000"/>
+  <simulation>
+    <map_rotational_actuator port="motor.velocity" target="axle"/>
+    <map_rotational_encoder port="encoder.state" target="axle"/>
+  </simulation>
+</component>

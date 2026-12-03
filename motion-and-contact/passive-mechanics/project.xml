@@ -1,0 +1,5 @@
+<project schema="1" uid="uid://jywpfpmwpsyufk5j7vdemvpej4" name="Spring carriage" entry="scene.xml">
+  <definition path="system.xml"/>
+  <definition path="scene.xml"/>
+  <definition path="carriage/component.xml"/>
+</project>

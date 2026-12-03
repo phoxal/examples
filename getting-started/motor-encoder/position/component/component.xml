@@ -1,0 +1,22 @@
+<component schema="1" version="0.1.0" uid="uid://kc3ldrxkcbcnlmg6opexjn2eya" name="Motor with Encoder">
+  <solid id="housing" geometry="box" size="0.13 0.1 0.11" color="0.18 0.26 0.34 1"/>
+  <solid id="wheel" geometry="box" size="0.24 0.075 0.035" position="0 -0.09 0" color="0.87 0.47 0.16 1"/>
+  <joint id="shaft" label="Motor shaft" kind="rotational" a="housing" b="wheel" frame_a="0 -0.09 0" axis="0 1 0">
+    <actuation max_torque="0.3" max_speed="12" idle_w="0.1" max_w="4">
+      <servo velocity_gain="0.4" position_gain="4"/>
+    </actuation>
+    <encoder period_ns="8000000" freshness_ns="18000000" resolution="0.001" power_w="0.03">
+      <measurement delay_ns="2000000"/>
+    </encoder>
+  </joint>
+  <primary body="housing"/>
+  <battery id="supply" body="housing" voltage="12" max_w="14" capacity_j="100" initial_j="100"/>
+  <computing id="controller" label="Motor Host" body="housing" profile="phoxal.virtual.v1"/>
+  <driver manifest="driver/Cargo.toml" tick_ns="10000000" memory_bytes="131072" fuel_per_callback="1000000"/>
+  <simulation>
+    <map_rotational_actuator port="motor.velocity" target="shaft"/>
+    <map_rotational_encoder port="encoder.state" target="shaft"/>
+    <custom_port port="health.set_limit"/>
+    <custom_port port="health.state"/>
+  </simulation>
+</component>

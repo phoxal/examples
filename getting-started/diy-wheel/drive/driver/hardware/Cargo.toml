@@ -1,0 +1,9 @@
+[package]
+name = "phoxal-diy-wheel-hardware"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+phoxal.workspace = true
+phoxal-diy-wheel-api = { path = ".." }

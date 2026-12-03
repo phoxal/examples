@@ -1,0 +1,11 @@
+<system schema="1" version="0.1.0" uid="uid://m5tnukv54rhqji5rebidm4x66m" name="GPIO LED bench">
+  <include id="breadboard" path="../esp32-led-bench/component.xml" ownership="external" uid="uid://chgvaqhzhjduxfgx3di6zavoky"/>
+  <primary child="breadboard"/>
+  <include ownership="library" dependency="blue-led" id="indicator" position="0.03302 -0.0127 0" rotation="0 0 1 0"/>
+  <include id="computer" path="components/host/component.xml" ownership="owned"/>
+  <attachment id="indicator_mount" a="breadboard.solid:board" b="indicator.solid:package" frame_a="0.03302 -0.0127 0" rotation_a="0 0 1 0" collide="false" geometry_a="3f87e932b805fea795617d204106db29eb41efbe6f431007f6a6da2f0be85ed6" geometry_b="593dbf6f009a03f0226bdd9a09d225d44032fffde0095e51ab32ef41ef273476"/>
+  <host component="computer" computing="cpu"/>
+  <wire id="led_signal" from="computer.gpio" to="indicator.signal"/>
+  <behavior dependency="blink" id="blink" fuel_per_callback="2000000"/>
+  <connection id="blink_indicator" from="blink.light.set" to="indicator.light.set"/>
+</system>

@@ -1,0 +1,10 @@
+<project schema="1" uid="uid://xfllfjdmbe6m7l5eezburjmamu" name="Motor Joint Position" entry="scene.xml">
+  <definition path="system.xml"/>
+  <definition path="scene.xml"/>
+  <definition path="component/component.xml"/>
+  <definition path="environment.scene.xml"/>
+  <definition path="scenario.xml"/>
+  <library release="v0.1.0" commit="741c491df9feb9c0f8b9f60ce78bc9318c3ec76e">
+    <dependency id="joint-position" uid="uid://gwsp3bihezd3reckdhqndr5nme"/>
+  </library>
+</project>

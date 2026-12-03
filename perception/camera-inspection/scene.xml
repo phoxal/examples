@@ -1,0 +1,12 @@
+<scene schema="1" version="0.1.0" uid="uid://hpmhamrpxrg4rcx6jsv7vnlauy" name="Camera inspection at the near limit">
+  <environment gravity="0 0 0" ground="false" seed="7"/>
+  <include ownership="library" dependency="perception-bench" id="bench" position="0 0 0.28" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+  <include ownership="library" dependency="optical-test-target" id="reference" position="2 0 0.33" rotation="0 0 1 0" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+  <include ownership="library" dependency="optical-test-target" id="near" position="0.22 0.575 0.33" rotation="0 0 1 0" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

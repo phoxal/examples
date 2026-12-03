@@ -1,0 +1,9 @@
+<system schema="1" version="0.1.0" uid="uid://2qyb4cey3zctdf5k45mcu72ley" name="UR5e workcell arm">
+  <include ownership="library" dependency="ur5e-arm" id="arm"/>
+  <primary child="arm"/>
+  <host component="arm" computing="controller"/>
+  <controller>
+    <export_port port="motion" target="arm.motion"/>
+    <export_port port="target" target="arm.target"/>
+  </controller>
+</system>

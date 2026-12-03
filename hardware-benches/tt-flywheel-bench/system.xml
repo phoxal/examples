@@ -1,0 +1,13 @@
+<system schema="1" version="0.1.0" uid="uid://nfcfwz4hop5w376ka2io4m6z4i" name="Yellow TT gearmotor and flywheel" category="Mechanism">
+  <include id="bench" ownership="owned" path="component.xml"/>
+  <primary child="bench"/>
+  <host component="bench" computing="bench_controller"/>
+  <include id="flywheel" ownership="owned" path="flywheel.component.xml"/>
+  <include ownership="library" dependency="tt-gearmotor" id="motor" label="Yellow TT gearmotor" position="0.012 0 0.032" rotation="0.7071067811865475 0 0 0.7071067811865476"/>
+  <attachment id="mounting_joint" label="Motor to upright" a="bench.solid:upright" b="motor.solid:housing" frame_a="-0.0104 0.0093 0.032" frame_b="-0.0224 0 -0.0093" rotation_a="0.7071067811865475 0 0 0.7071067811865476" geometry_a="b1d3ee3fb0878688f10a9f6b864b01e417b68c16cbca5ade440a37836eb726ce" geometry_b="47a4ade13e7052d0049fbb7c7dc1f0e55456fea116ef8a86722ef2e35008403f"/>
+  <attachment id="output" label="Flywheel to shaft" a="motor.solid:shaft" b="flywheel.solid:flywheel" frame_a="0 0 0.018" frame_b="0 0 -0.003" geometry_a="2d51c51b0994fdab0791aca9503e34cf1ef97f8ac643250c4eb32ce8dc33f408" geometry_b="c8ef5e109cb91320d49d67b47804f8eb0abd1f5c06883172a07e475bd5ce205a"/>
+  <behavior id="spin" path="behaviors/spin/behavior.xml" fuel_per_callback="2000000">
+    <setting name="torque_nm" value="0.025"/>
+  </behavior>
+  <connection id="drive_flywheel" from="spin.effort" to="motor.effort"/>
+</system>

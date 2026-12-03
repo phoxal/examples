@@ -1,0 +1,12 @@
+<project schema="1" uid="uid://y6mdk3osnfn4cau4ww424gdt5q" name="Yellow TT · Drive a flywheel Scene" entry="world.scene.xml">
+  <definition path="system.xml"/>
+  <definition path="world.scene.xml"/>
+  <definition path="behaviors/spin/behavior.xml"/>
+  <definition path="component.xml"/>
+  <definition path="environment.scene.xml"/>
+  <definition path="flywheel.component.xml"/>
+  <definition path="scenario.xml"/>
+  <library release="v0.1.0" commit="741c491df9feb9c0f8b9f60ce78bc9318c3ec76e">
+    <dependency id="tt-gearmotor" uid="uid://ppi2tmsoqnaypdf4coflonwfi4"/>
+  </library>
+</project>

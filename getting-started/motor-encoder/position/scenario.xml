@@ -1,0 +1,9 @@
+<scenario schema="1" version="0.1.0" uid="uid://5rvg5du3ajho5hqmsytqxirioe" name="Joint position targets and expiry">
+  <template path="environment.scene.xml" uid="uid://5w235x57cblsjk2vcor2rd3qfq"/>
+  <include id="bench" path="system.xml" ownership="owned" position="0 0 0.23" placement="fixed" uid="uid://co4wn7fjjvedlku7n3iikif6oq">
+    <anchor endpoint="primary"/>
+  </include>
+  <program id="joint_position" manifest="tests/joint_position/Cargo.toml" timeout_ns="3000000000"/>
+  <connection id="target" from="scenario.target" to="bench.target"/>
+  <connection id="encoder" from="bench.encoder" to="scenario.encoder"/>
+</scenario>

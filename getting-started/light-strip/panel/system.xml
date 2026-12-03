@@ -1,0 +1,7 @@
+<system schema="1" version="0.1.0" uid="uid://7ta7xxryip76yz3q62afeq6yom" name="Light panel">
+  <include id="emitters" label="Emitter strip" path="emitter/component.xml" ownership="owned"/>
+  <primary child="emitters"/>
+  <host component="emitters" computing="controller"/>
+  <controller id="control" entry="StripController"/>
+  <connection id="set_emitters" from="control.emitters.set" to="emitters.light.set"/>
+</system>

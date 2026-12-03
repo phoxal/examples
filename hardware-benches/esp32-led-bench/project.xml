@@ -1,0 +1,15 @@
+<project schema="1" uid="uid://zhxssqirnf2t364ud76c25dk4m" name="Blue LED · Dark Bench Scene" entry="world.scene.xml">
+  <definition path="system.xml"/>
+  <definition path="world.scene.xml"/>
+  <definition path="component.xml"/>
+  <definition path="environment.scene.xml"/>
+  <definition path="scenario.xml"/>
+  <definition path="shadow.scenario.xml"/>
+  <definition path="shadow/environment.scene.xml"/>
+  <definition path="shadow/world.scene.xml"/>
+  <library release="v0.1.0" commit="741c491df9feb9c0f8b9f60ce78bc9318c3ec76e">
+    <dependency id="blink" uid="uid://unconbdfyjcdtmgsj2onm45wua"/>
+    <dependency id="blue-led" uid="uid://kaww4eipe5gbzlvctrr2ahmliq"/>
+    <dependency id="esp32-devkitc-v4" uid="uid://42oqa4ekwfcjrc7k6ov5rw5qji"/>
+  </library>
+</project>

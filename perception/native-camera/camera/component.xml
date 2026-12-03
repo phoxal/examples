@@ -1,0 +1,16 @@
+<component schema="1" version="0.1.0" uid="uid://uiekrpladjgo7l6zyr34ujdrdy" name="RGB and depth camera module">
+  <solid id="housing" geometry="box" size="0.12 0.14 0.02" color="0.19 0.25 0.31 1"/>
+  <primary body="housing"/>
+  <light id="detected" label="Target detected" body="housing" model="indicator" position="0.04 0 0.011" color="0.1 1 0.35" power_w="0.05" peak_cd="0.04" half_intensity_deg="30" range_m="0.25"/>
+  <camera id="color" label="Full-resolution RGB" body="housing" position="0 0 0.011" format="rgb" width="1920" height="1080" intrinsics="960 960 960 540" min_m="0.02" max_m="5" period_ns="20000000" freshness_ns="40000000" power_w="0.3"/>
+  <camera id="depth" label="Depth" body="housing" position="0 0 0.011" format="depth" width="64" height="40" intrinsics="32 32 32 20" min_m="0.02" max_m="5" period_ns="20000000" freshness_ns="40000000" power_w="0.3"/>
+  <battery id="supply" body="housing" voltage="5" max_w="10" capacity_j="100" initial_j="100"/>
+  <computing id="controller" body="housing" profile="phoxal.virtual.v1"/>
+  <driver manifest="driver/Cargo.toml" tick_ns="10000000" memory_bytes="131072" fuel_per_callback="1000000"/>
+  <simulation>
+    <map_rgb_camera port="rgb.frame" target="color"/>
+    <map_depth_camera port="depth.frame" target="depth"/>
+    <map_battery port="battery.state"/>
+    <map_light port="indicator.set" targets="detected"/>
+  </simulation>
+</component>

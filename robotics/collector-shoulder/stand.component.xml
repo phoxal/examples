@@ -1,0 +1,11 @@
+<component schema="1" version="0.1.0" uid="uid://fppk4xxmzgoct2f5mjysajrn44" name="Powered shoulder bench">
+  <physical_material id="steel" name="Powder-coated steel" density="7850" friction="0.6" restitution="0"/>
+  <solid id="base" label="Base plate" geometry="box" size="0.30 0.23 0.03" position="0 0 0.015" color="0.26 0.31 0.36 1" physical_material="steel"/>
+  <solid id="pedestal" label="Pedestal" geometry="box" size="0.067 0.067 0.08" position="0 0 0.07" color="0.33 0.40 0.46 1" physical_material="steel"/>
+  <solid id="deck" label="Motor plate" geometry="box" size="0.095 0.095 0.02" position="0 0 0.12" color="0.26 0.31 0.36 1" physical_material="steel"/>
+  <primary body="base"/>
+  <joint id="pedestal_base" label="Pedestal mount" kind="fixed" a="base" b="pedestal" frame_a="0 0 0.055"/>
+  <joint id="motor_deck" label="Motor plate mount" kind="fixed" a="pedestal" b="deck" frame_a="0 0 0.05"/>
+  <battery id="supply" label="12 V bench supply" body="base" capacity_j="1000" initial_j="1000" max_w="24" voltage="12"/>
+  <computing id="computer" label="Bench Host" body="base" profile="phoxal.virtual.v1"/>
+</component>

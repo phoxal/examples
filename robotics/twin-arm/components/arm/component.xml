@@ -1,0 +1,8 @@
+<component schema="1" version="0.1.0" uid="uid://3q6zcohjcbd6zd2r6vtnxica5i" name="Single-axis articulated arm">
+  <include id="mount" path="mount.component.xml" ownership="owned"/>
+  <include ownership="library" dependency="tt-gearmotor" id="shoulder" position="0 0 0.03"/>
+  <include id="link" path="link.component.xml" ownership="owned" position="0.045 0 0.057"/>
+  <primary child="mount"/>
+  <attachment id="shoulder_mount" a="mount.solid:base" b="shoulder.solid:housing" frame_a="0 0 0.03" collide="false"/>
+  <attachment id="link_mount" a="shoulder.solid:shaft" b="link.solid:bar" frame_a="0 0 0.027" frame_b="-0.045 0 0" collide="false"/>
+</component>

@@ -1,0 +1,17 @@
+<system schema="1" version="0.1.0" uid="uid://3xlys2ygpbc75hkjftvhrb5uzm" name="Twin articulated arms" self_collision="off">
+  <include id="stand" path="components/stand/component.xml" ownership="owned"/>
+  <include id="left_arm" label="Left arm" path="components/arm/component.xml" ownership="owned" position="0 0.12 0.035"/>
+  <include id="right_arm" label="Right arm" path="components/arm/component.xml" ownership="owned" position="0 -0.12 0.035"/>
+  <primary child="stand"/>
+  <host component="stand" computing="computer"/>
+  <attachment id="left_mount" a="stand.solid:plate" b="left_arm.mount.solid:base" frame_a="0 0.12 0.035" collide="false"/>
+  <attachment id="right_mount" a="stand.solid:plate" b="right_arm.mount.solid:base" frame_a="0 -0.12 0.035" collide="false"/>
+  <behavior id="left_motion" path="../../hardware-benches/tt-flywheel-bench/behaviors/spin/behavior.xml">
+    <setting name="torque_nm" value="0.025"/>
+  </behavior>
+  <behavior id="right_motion" path="../../hardware-benches/tt-flywheel-bench/behaviors/spin/behavior.xml">
+    <setting name="torque_nm" value="-0.015"/>
+  </behavior>
+  <connection id="left_effort" from="left_motion.effort" to="left_arm/shoulder.effort"/>
+  <connection id="right_effort" from="right_motion.effort" to="right_arm/shoulder.effort"/>
+</system>

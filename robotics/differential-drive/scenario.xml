@@ -1,0 +1,9 @@
+<scenario schema="1" version="0.1.0" uid="uid://oaaa5dkgvfcqpm2bu7j25osldy" name="Drive and verify wheel odometry">
+  <template path="environment.scene.xml" uid="uid://uqq2djuf7bi2nkcsgsretstv3q"/>
+  <include id="rover" label="Rover" path="system.xml" ownership="owned" position="0 0 0.072" placement="free" uid="uid://dz36rb2klrbkvnhjssztsxxdpm"/>
+
+  <program id="drive" manifest="tests/drive/Cargo.toml" timeout_ns="3500000000"/>
+  <connection id="command" from="scenario.drive" to="rover.drive"/>
+  <connection id="estimate" from="rover.odometry" to="scenario.odometry"/>
+  <connection id="encoder_read" from="rover.left_encoder" to="scenario.left_encoder"/>
+</scenario>

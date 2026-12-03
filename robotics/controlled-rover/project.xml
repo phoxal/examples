@@ -1,0 +1,19 @@
+<project schema="1" uid="uid://ttscftisb6nu6hkko3765ucaei" name="Controlled Rover" entry="scene.xml">
+  <definition path="system.xml"/>
+  <definition path="scene.xml"/>
+  <definition path="behaviors/drive/behavior.xml"/>
+  <definition path="components/chassis/component.xml"/>
+  <definition path="components/drive/component.xml"/>
+  <definition path="components/electronics/component.xml"/>
+  <definition path="components/electronics/components/battery/component.xml"/>
+  <definition path="components/electronics/components/computing/component.xml"/>
+  <definition path="environment.scene.xml"/>
+  <definition path="interventions.scenario.xml"/>
+  <definition path="interventions/scene.xml"/>
+  <definition path="interventions/button/component.xml"/>
+  <definition path="interventions/environment.scene.xml"/>
+  <definition path="scenario.xml"/>
+  <library release="v0.1.0" commit="741c491df9feb9c0f8b9f60ce78bc9318c3ec76e">
+    <dependency id="battery-reserve" uid="uid://dirbwekianbqnampwovofmna3y"/>
+  </library>
+</project>

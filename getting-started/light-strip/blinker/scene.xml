@@ -1,0 +1,6 @@
+<scene schema="1" version="0.1.0" uid="uid://fau73hlx35ewfifsxurn7qnxgu" name="Blinking light strip">
+  <environment step_ns="2000000" ground="false"/>
+  <include id="strip" label="Three-emitter strip" ownership="owned" path="system.xml" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

@@ -1,0 +1,7 @@
+<scenario schema="1" version="0.1.0" uid="uid://enpuipwuouedwad44whcgw2wyq" name="Physical Scenario inputs">
+  <template path="interventions/environment.scene.xml" uid="uid://zrghxuvc7zmnpo2vbxofh5siyu"/>
+  <include id="rover" label="Rover" ownership="owned" path="system.xml" position="0 0 0.08" placement="free" uid="uid://dsvbk5ihrbhklkbnzh6kwi6vbe"/>
+
+  <program id="physical_inputs" manifest="tests/physical_inputs/Cargo.toml" timeout_ns="2000000000"/>
+  <connection id="observe_target" from="rover.target" to="scenario.target"/>
+</scenario>

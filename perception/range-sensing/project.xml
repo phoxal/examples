@@ -1,0 +1,7 @@
+<project schema="1" uid="uid://wsqllfwlnm2rxmzytaxn7drsla" name="Perception calibration bench" entry="scene.xml">
+  <definition path="scene.xml"/>
+  <library release="v0.1.0" commit="741c491df9feb9c0f8b9f60ce78bc9318c3ec76e">
+    <dependency id="optical-test-target" uid="uid://mapebut3nvhc3ea3zpwtukumnm"/>
+    <dependency id="perception-bench" uid="uid://jstyfuzoinebdchumosoacg4bq"/>
+  </library>
+</project>

@@ -1,0 +1,6 @@
+<component schema="1" version="0.1.0" uid="uid://czkzelds6zh6dp5jie77agimuy" name="Powered test stand">
+  <solid id="plate" geometry="box" size="0.22 0.45 0.04" color="0.19 0.22 0.25 1"/>
+  <primary body="plate"/>
+  <battery id="supply" body="plate" capacity_j="1000" initial_j="1000" max_w="30" voltage="6"/>
+  <computing id="computer" body="plate" profile="phoxal.virtual.v1"/>
+</component>

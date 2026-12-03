@@ -1,0 +1,3 @@
+<scene schema="1" version="0.1.0" uid="uid://m3bn7knr3riihp3sxmnjeseese" name="DDSM115 · Spin, measure and coast Scene">
+  <environment step_ns="2000000" ground="false" sun_azimuth_deg="-122" sun_elevation_deg="48" sun_lux="1800" ambient_light="175" sky_brightness="0.32" exposure_ev="8.7"/>
+</scene>

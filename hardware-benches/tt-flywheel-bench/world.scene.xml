@@ -1,0 +1,6 @@
+<scene schema="1" version="0.1.0" uid="uid://hfb6zijhyffdpapnov3plbqbfi" name="Yellow TT · Drive a flywheel Scene">
+  <environment step_ns="2000000" ground="false" sun_azimuth_deg="-122" sun_elevation_deg="48" sun_lux="1600" ambient_light="100" sky_brightness="0.32" exposure_ev="9"/>
+  <include id="mechanism" label="TT flywheel bench" ownership="owned" path="system.xml" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

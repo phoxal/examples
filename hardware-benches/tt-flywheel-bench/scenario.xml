@@ -1,0 +1,7 @@
+<scenario schema="1" version="0.1.0" uid="uid://vghifcejo2ppj2uupd432f5f4e" name="Yellow TT · Drive a flywheel">
+  <template path="environment.scene.xml" uid="uid://73brwlhmbfoqnd3bibndktv5zu"/>
+  <include id="mechanism" label="TT flywheel bench" ownership="owned" path="system.xml" placement="fixed" uid="uid://nfcfwz4hop5w376ka2io4m6z4i">
+    <anchor endpoint="primary"/>
+  </include>
+  <program id="drive_flywheel" manifest="tests/drive_flywheel/Cargo.toml" timeout_ns="1000000000"/>
+</scenario>

@@ -1,0 +1,7 @@
+<scene schema="1" version="0.1.0" uid="uid://bgsdl2qykjd5zloxlzuy2ag7eu" name="Cube drop world">
+  <environment gravity="0 0 -9.80665" step_ns="2000000" seed="7" ground="true" />
+  <frame id="parcel_drop" label="Parcel drop" position="1 0 0.6"/>
+  <frame id="parcel_copy" label="Parcel copy" position="2 0 0.6"/>
+  <frame id="parcel_inspection" label="Parcel inspection" position="-1 0 0.6"/>
+  <include id="cube" ownership="owned" path="system.xml" position="0 0 0.6" placement="free" />
+</scene>

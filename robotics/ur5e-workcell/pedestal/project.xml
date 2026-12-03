@@ -1,0 +1,4 @@
+<project schema="1" uid="uid://cfns5e6zi3u54xacbabznfvf2q" name="Bench pedestal" entry="system.xml">
+  <definition path="system.xml"/>
+  <definition path="component.xml"/>
+</project>

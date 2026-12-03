@@ -1,0 +1,9 @@
+<project schema="1" uid="uid://swfa4qrzdd5hnxjtzmi4tgcpum" name="Scenario Basics" entry="scene.xml">
+  <definition path="system.xml"/>
+  <definition path="scene.xml"/>
+  <definition path="components/cube/component.xml"/>
+  <definition path="environment.scene.xml"/>
+  <definition path="parcel/component.xml"/>
+  <definition path="runtime-occurrences.scenario.xml"/>
+  <definition path="scenario.xml"/>
+</project>

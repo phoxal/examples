@@ -1,0 +1,11 @@
+<project schema="1" uid="uid://xumotjjoirhz3nu4ecsw55vrs4" name="GPIO LED bench" entry="world.scene.xml">
+  <definition path="system.xml"/>
+  <definition path="world.scene.xml"/>
+  <definition path="components/host/component.xml"/>
+  <definition path="environment.scene.xml"/>
+  <definition path="scenario.xml"/>
+  <library release="v0.1.0" commit="741c491df9feb9c0f8b9f60ce78bc9318c3ec76e">
+    <dependency id="blink" uid="uid://unconbdfyjcdtmgsj2onm45wua"/>
+    <dependency id="blue-led" uid="uid://kaww4eipe5gbzlvctrr2ahmliq"/>
+  </library>
+</project>

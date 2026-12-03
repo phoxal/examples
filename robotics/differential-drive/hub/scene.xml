@@ -1,0 +1,7 @@
+<scene schema="1" version="0.1.0" uid="uid://zwogbj7yhffbjonvosbokkgecy" name="Differential Drive · DDSM115 hubs">
+  <environment step_ns="2000000" ground="true"/>
+  <include id="rover" label="Rover" path="system.xml" ownership="owned" position="0 0 0.072" placement="free"/>
+  <include id="barrier" label="Barrier" path="barrier/component.xml" ownership="owned" position="0.94 0 0.1" placement="fixed">
+    <anchor endpoint="primary"/>
+  </include>
+</scene>

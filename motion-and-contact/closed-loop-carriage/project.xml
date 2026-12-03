@@ -1,0 +1,5 @@
+<project schema="1" uid="uid://j23u2epgvcfsa53kxsjoxfzj24" name="Closed-loop carriage bench" entry="scene.xml">
+  <definition path="system.xml"/>
+  <definition path="scene.xml"/>
+  <definition path="component.xml"/>
+</project>
