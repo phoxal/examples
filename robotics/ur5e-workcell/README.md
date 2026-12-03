@@ -4,7 +4,7 @@ Open [scene.xml](scene.xml) and press **Play** for the automatic six-axis sweep.
 The workcell System uses the integrated UR5e Component.
 The Scene anchors the arm above its fixed pedestal.
 The Component owns seven upstream link meshes, six rotational Joints, their typed Actuation and Encoders, and the arm Driver.
-See the [System source](system.xml) and [UR5e Component guide](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/components/robots/ur5e/README.md).
+See the [System source](system.xml) and [UR5e Component guide](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/components/robots/ur5e/README.md).
 
 The System's declarative Controller exposes the arm's `motion` Command and `target` State ports.
 The motion contract supports six-axis jog and pose commands and explicit release.

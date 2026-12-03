@@ -1,6 +1,6 @@
 <project schema="1" uid="uid://e7ggsbmbej3smxrlmatsziapda" name="Grip and lift a rigid egg Scene" entry="world.scene.xml">
   <definition path="world.scene.xml"/>
-  <library release="v0.1.0" commit="741c491df9feb9c0f8b9f60ce78bc9318c3ec76e">
+  <library release="v0.1.0" commit="dc0f17f4ce0c8931cc29aa67d5244161389ddfd1">
     <dependency id="conveyor" uid="uid://gsc5qv76gng5lel623r5acvvvu"/>
     <dependency id="egg" uid="uid://2uuk3cnjqnb3xkqkhxaavws76a"/>
     <dependency id="table" uid="uid://tpjm5kgrabb3bjxiyldeay72li"/>

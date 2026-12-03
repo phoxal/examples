@@ -7,7 +7,7 @@
   <definition path="panel/component.xml"/>
   <definition path="panel/geometry/component.xml"/>
   <definition path="scenario.xml"/>
-  <library release="v0.1.0" commit="741c491df9feb9c0f8b9f60ce78bc9318c3ec76e">
+  <library release="v0.1.0" commit="dc0f17f4ce0c8931cc29aa67d5244161389ddfd1">
     <dependency id="battery-reserve" uid="uid://dirbwekianbqnampwovofmna3y"/>
     <dependency id="depth-obstacle" uid="uid://ad3dymrl5fapvjvoqy2op4kcte"/>
   </library>

@@ -27,9 +27,15 @@ jobs:
           persist-credentials: false
       - name: Download Studio
         run: |
-          gh release download --repo phoxal/studio --pattern Phoxal-Studio-macos-arm64.zip \
+          gh release download --repo phoxal/studio \
+            --pattern Phoxal-Studio-macos-arm64.zip \
+            --pattern Phoxal-Studio-macos-arm64.zip.sha256 \
             --dir "$RUNNER_TEMP" -- "$STUDIO_RELEASE"
+          (cd "$RUNNER_TEMP" && shasum -a 256 --check Phoxal-Studio-macos-arm64.zip.sha256)
           ditto -x -k "$RUNNER_TEMP/Phoxal-Studio-macos-arm64.zip" "$RUNNER_TEMP"
+          app="$RUNNER_TEMP/Phoxal.app"
+          codesign --verify --deep --strict "$app"
+          test "$("$app/Contents/MacOS/phoxal-studio" --version)" = "phoxal-studio ${STUDIO_RELEASE#v}"
       - name: Validate saved Projects with the bundled Library
         run: |
           export PHOXAL_STATE_DIR="$RUNNER_TEMP/phoxal-state"

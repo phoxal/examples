@@ -1,7 +1,7 @@
 # Grip and lift a rigid egg
 
-Open the Library’s [Egg grip Scenario](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/systems/robots/ur5e-electric/egg-grip.scenario.xml) from the UR5e electric-gripper System in Studio’s Library and choose **Run Test…**.
-The [egg-grip Scene](world.scene.xml) uses the same robot and fixtures as the [packaging bench](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/scenes/packaging-line/README.md) and places a rigid egg beside the electric-gripper UR5e.
+Open the Library’s [Egg grip Scenario](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/systems/robots/ur5e-electric/egg-grip.scenario.xml) from the UR5e electric-gripper System in Studio’s Library and choose **Run Test…**.
+The [egg-grip Scene](world.scene.xml) uses the same robot and fixtures as the [packaging bench](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/scenes/packaging-line/README.md) and places a rigid egg beside the electric-gripper UR5e.
 The Scenario places the UR5e as its System under test alongside the independent table, conveyor and egg.
 The arm's selected Computing Host runs both Drivers, and its Battery supplies the arm and gripper in simulation.
 

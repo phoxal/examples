@@ -2,7 +2,7 @@
 
 Open [Spin, measure and coast](scenario.xml) in Studio and choose **Run Test… → Run in Viewport**.
 Play runs the same demonstration.
-The stand holds the [DDSM115](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/components/motion-and-mechanics/ddsm115/README.md) through its stationary mounting face.
+The stand holds the [DDSM115](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/components/motion-and-mechanics/ddsm115/README.md) through its stationary mounting face.
 The sole rotating Joint carries the typed Actuation and Encoder.
 The bench Behavior refreshes a 19.5 rad/s command on `motor.velocity` until its final deadline at one second.
 The simulated wheel coasts after that deadline.

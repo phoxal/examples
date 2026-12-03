@@ -2,7 +2,7 @@
 
 Open [scene.xml](scene.xml), select **Play**, then pause after the first LiDAR revolution.
 Open **Inspect** and expand the instruments to compare samples, timestamps and captured settings.
-The Scene fixes the [Library instrument rail](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/systems/fixtures-and-terrain/perception-bench/README.md) and its [matte reference panel](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/components/fixtures-and-terrain/optical-test-target/README.md) on a common axis.
+The Scene fixes the [Library instrument rail](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/systems/fixtures-and-terrain/perception-bench/README.md) and its [matte reference panel](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/components/fixtures-and-terrain/optical-test-target/README.md) on a common axis.
 
 | Instrument | Expected at the 2 m panel |
 | --- | --- |

@@ -2,7 +2,7 @@
 
 Open the [Project](project.xml) in Studio and choose **Play** in Test.
 The [System](system.xml) places one [composite arm definition](components/arm/component.xml) twice on a fixed bench.
-Each arm combines a locally authored mount and link with the Library's [TT gearmotor](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/components/motion-and-mechanics/tt-gearmotor/README.md).
+Each arm combines a locally authored mount and link with the Library's [TT gearmotor](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/components/motion-and-mechanics/tt-gearmotor/README.md).
 Its link attaches to the motor's shaft so it can rotate independently of the motor housing.
 
 The System routes the same [Hold torque Behavior](../../hardware-benches/tt-flywheel-bench/behaviors/spin/behavior.xml) to the two shoulder Drivers through `left_arm/shoulder.effort` and `right_arm/shoulder.effort`.

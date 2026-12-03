@@ -8,7 +8,7 @@
   <definition path="environment.scene.xml"/>
   <definition path="scenario.xml"/>
   <definition path="wheel/component.xml"/>
-  <library release="v0.1.0" commit="741c491df9feb9c0f8b9f60ce78bc9318c3ec76e">
+  <library release="v0.1.0" commit="dc0f17f4ce0c8931cc29aa67d5244161389ddfd1">
     <dependency id="differential-motion" uid="uid://e2go77r44rml5o7silkahpknai"/>
     <dependency id="differential-odometry" uid="uid://4rufjuqcabkftdybp4gzztjxpi"/>
   </library>

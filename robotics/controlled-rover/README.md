@@ -11,7 +11,7 @@ The installed 20 Wh pack powers both wheel Drivers and the Computing board.
 The left and right Drive occurrences share a Component definition while each has its own Driver instance, Encoder and Actuation.
 
 The System Controller exposes the Behavior's `drive` Command input and `target` State output.
-The System connects the shared pack's typed Battery State to the reusable [Battery Reserve Behavior](https://github.com/phoxal/library/tree/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/behaviors/battery-reserve).
+The System connects the shared pack's typed Battery State to the reusable [Battery Reserve Behavior](https://github.com/phoxal/library/tree/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/behaviors/battery-reserve).
 It enters reserve below 20% charge and returns to normal at 20%.
 The drive Behavior limits tread-speed targets to 0.2 m/s in reserve.
 It starts in normal mode and keeps the last available classification when telemetry is unavailable.

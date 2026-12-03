@@ -3,7 +3,7 @@
 Clone this repository and open a Project, Scene or Scenario in [Phoxal Studio](https://github.com/phoxal/studio).
 Studio prepares the managed simulation environment when an authored Host needs it.
 Each Project contains its own setup and source, and records the exact Library release for reusable dependencies.
-Reusable catalog definitions belong in the [Library](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/README.md) and are referenced explicitly when a demonstration needs them.
+Reusable catalog definitions belong in the [Library](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/README.md) and are referenced explicitly when a demonstration needs them.
 
 ## Getting started
 
@@ -49,12 +49,12 @@ Reusable catalog definitions belong in the [Library](https://github.com/phoxal/l
 | [Controlled Rover](robotics/controlled-rover/README.md) | [Scene](robotics/controlled-rover/scene.xml) or [Scenario](robotics/controlled-rover/scenario.xml) | Run a powered robot with composite electronics and test motion through its typed Controller ports. |
 | [Twin articulated arms](robotics/twin-arm/README.md) | [Project](robotics/twin-arm/project.xml) | Drive two occurrences of one composite arm from independently configured Behaviors on one virtual Host. |
 | [Collector shoulder](robotics/collector-shoulder/README.md) | [Scenario](robotics/collector-shoulder/scenario.xml) | Position a loaded link through typed motor and encoder ports and verify command expiry. |
-| [Mobile collector](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/systems/robots/mobile-collector/README.md) | [Project](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/systems/robots/mobile-collector/project.xml) | Stop at the station, collect a puck, and verify that it settles in the onboard tray. |
+| [Mobile collector](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/systems/robots/mobile-collector/README.md) | [Project](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/systems/robots/mobile-collector/project.xml) | Stop at the station, collect a puck, and verify that it settles in the onboard tray. |
 | [Scenario interventions](robotics/scenario-interventions/README.md) | [Scenario](robotics/controlled-rover/interventions.scenario.xml) | Exercise a physical Button, obstacle placement, and virtual Host retirement on the Controlled Rover. |
 | [Robot V1](robotics/robot-v1/README.md) | [Project](robotics/robot-v1/project.xml) | Inspect the Library’s reference rover with two driven wheels and one passive rear caster. |
 | [UR5e workcell](robotics/ur5e-workcell/README.md) | [Scene](robotics/ur5e-workcell/scene.xml) or [Scenario](robotics/ur5e-workcell/scenario.xml) | Watch the automatic sweep or verify typed jog, release and measured arm motion. |
-| [Egg grip](robotics/egg-grip/README.md) | [Scenario](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/systems/robots/ur5e-electric/egg-grip.scenario.xml) | Reuse the Library’s packaging Scene and verify contact and lift with the electric gripper. |
-| [Vacuum pick and transfer](robotics/vacuum-transfer/README.md) | [Scenario](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/systems/robots/ur5e-vacuum/vacuum-transfer.scenario.xml) | Confirm contact before pickup, carry a flat puck, and verify release and settling inside a tray. |
+| [Egg grip](robotics/egg-grip/README.md) | [Scenario](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/systems/robots/ur5e-electric/egg-grip.scenario.xml) | Reuse the Library’s packaging Scene and verify contact and lift with the electric gripper. |
+| [Vacuum pick and transfer](robotics/vacuum-transfer/README.md) | [Scenario](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/systems/robots/ur5e-vacuum/vacuum-transfer.scenario.xml) | Confirm contact before pickup, carry a flat puck, and verify release and settling inside a tray. |
 
 ## Run from the checkout
 
@@ -77,6 +77,7 @@ PHOXAL_STUDIO=phoxal-studio sh .github/check-projects.sh
 ```
 
 The hosted job uses the Studio release selected by the repository's `PHOXAL_STUDIO_RELEASE` variable or the manual workflow input.
+It checks the ZIP checksum, app signature and Studio version before validating any Projects.
 CI validates saved Project sources on an Apple silicon runner.
 Run managed Scenario tests on a Mac with Studio's virtualization support.
 
@@ -88,4 +89,4 @@ Keep custom fixtures and their assets inside the journey, with a Component’s o
 Use `scenario.xml` for a Scenario entry point and `tests/<program-id>/Cargo.toml` for its Rust test program.
 Declare each Scenario in the Project that owns its subject System.
 Give variants with different owned Systems their own Project.
-Link shared Systems and Scene templates from the [Library](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/README.md).
+Link shared Systems and Scene templates from the [Library](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/README.md).

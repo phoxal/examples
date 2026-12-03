@@ -1,6 +1,6 @@
 # GPIO LED bench
 
-This Project joins the Library's [blue LED](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/components/lighting-and-indicators/blue-led/README.md) to [Blink](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/behaviors/blink/README.md) through the typed `light.set` Command.
+This Project joins the Library's [blue LED](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/components/lighting-and-indicators/blue-led/README.md) to [Blink](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/behaviors/blink/README.md) through the typed `light.set` Command.
 It uses the Raspberry Pi 2B Trixie target by default.
 The same Behavior blinks the modeled light in simulation and drives the hardware Provider through an admitted GPIO output.
 The hardware program needs one LED output and no switch.

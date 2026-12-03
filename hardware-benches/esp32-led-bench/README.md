@@ -2,7 +2,7 @@
 
 Open either Scenario in Studio and choose **Run Test… → Run in Viewport**.
 The bench contains a breadboard, a diffused blue LED and an ESP32-DevKitC V4.
-The ESP32 runs the [blink Behavior](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/behaviors/blink/behavior.xml) on its virtual Host.
+The ESP32 runs the [blink Behavior](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/behaviors/blink/behavior.xml) on its virtual Host.
 The LED Component exposes the SDK Light ports and maps them to its simulated emitter.
 A simulated power supply funds the LED and Host.
 

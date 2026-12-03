@@ -6,9 +6,9 @@ The [camera Component](camera/component.xml) maps its RGB, depth, Battery, and i
 The [detector Behavior](behaviors/detector/src/lib.rs) checks the target's color, range, frame dimensions, and capture time through typed ports.
 Two RGB readers share the same immutable pixel buffer.
 The indicator lights after the detector sees the same fresh capture twice.
-The shared [Battery Reserve Behavior](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/behaviors/battery-reserve/behavior.xml) reads the same Battery telemetry, enters reserve below 20%, and recovers at 30% or higher.
+The shared [Battery Reserve Behavior](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/behaviors/battery-reserve/behavior.xml) reads the same Battery telemetry, enters reserve below 20%, and recovers at 30% or higher.
 The System Controller exposes the resulting reserve State alongside Battery telemetry.
-The shared [Depth Obstacle Behavior](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/behaviors/depth-obstacle/README.md) reads the same depth frames and reports whether the panel is within two metres.
+The shared [Depth Obstacle Behavior](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/behaviors/depth-obstacle/README.md) reads the same depth frames and reports whether the panel is within two metres.
 
 Prepare the [managed simulation environment](https://github.com/phoxal/studio/blob/main/qualification/linux-host/README.md#run-the-integrated-studio-backend), then run the Scene from the Examples checkout.
 

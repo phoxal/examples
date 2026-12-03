@@ -17,7 +17,7 @@ The named connections carry signals directly to the program or Component that ow
 Motion and Odometry take the radius from the left wheel's primitive cylinder and the track width from the distance between the two wheel Solid origins after attachment fitting.
 Studio resolves these design settings to `0.07 m` and `0.46 m` for this assembly.
 
-[The hub System](hub/system.xml) installs two Library [DDSM115 hub motors](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/components/motion-and-mechanics/ddsm115/README.md) in the same chassis.
+[The hub System](hub/system.xml) installs two Library [DDSM115 hub motors](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/components/motion-and-mechanics/ddsm115/README.md) in the same chassis.
 It reuses the exact Motion and Odometry Behavior packages and connects the same standard `motor.velocity` and `encoder.state` ports.
 Both Scenarios run the same Rust program.
 Both Behaviors use the named **Rubber tread** collision cylinders to derive a 50.35 mm wheel radius and a 433 mm track width.
@@ -26,6 +26,6 @@ To use a measured calibration, switch a field to **Manual value** in Develop or 
 The two stationary hubs mount with opposite axle orientations.
 A modeled 18 V Makita pack supplies the hubs and Jetson Computing.
 
-See the [Library Motion and Odometry contract](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/behaviors/differential-drive/README.md) for wheel orientations, sample alignment and the preserved command and measurement deadlines.
+See the [Library Motion and Odometry contract](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/behaviors/differential-drive/README.md) for wheel orientations, sample alignment and the preserved command and measurement deadlines.
 
 The [wheel Driver workspace](wheel/driver/Cargo.toml) shares one Rust API between the simulation mappings and the hardware member.

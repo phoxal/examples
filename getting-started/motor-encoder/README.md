@@ -19,7 +19,7 @@ The [hardware member](component/driver/hardware/src/lib.rs) shows how external b
 
 ## Joint position
 
-[Motor Joint Position](position/system.xml) uses the same Component with the Library's [Joint position Behavior](https://github.com/phoxal/library/blob/741c491df9feb9c0f8b9f60ce78bc9318c3ec76e/behaviors/joint-position/README.md).
+[Motor Joint Position](position/system.xml) uses the same Component with the Library's [Joint position Behavior](https://github.com/phoxal/library/blob/dc0f17f4ce0c8931cc29aa67d5244161389ddfd1/behaviors/joint-position/README.md).
 The System sets a signed travel interval of −1 to 1 radian, a maximum speed of 4 rad/s, and a feedback age limit of 18 ms to match the modeled Encoder.
 Run [the position Scenario](position/scenario.xml) to exercise positive and negative targets, an out-of-range target, and command expiry.
 
