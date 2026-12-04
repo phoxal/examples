@@ -2,3 +2,4 @@
 .phoxal/
 .phoxal-release-library/
 target/
+.idea/
