@@ -1,0 +1,17 @@
+<system schema="1" version="0.1.0" uid="uid://tkbvdoe53ffenpvja56kampn2y" name="DDSM115 physical wheel bench" category="Mechanism">
+  <include id="stand" ownership="external" path="../speed-profile/stand.component.xml" uid="uid://x4jcoeqo65dtpecjll5jderkle"/>
+  <primary child="stand"/>
+  <include id="hub" label="DDSM115 wheel" ownership="library" dependency="ddsm115" position="0 0 0.065" rotation="0.7071067811865475 0 0 0.7071067811865476"/>
+  <include id="jetson" label="Jetson Orin Nano" ownership="library" dependency="jetson" position="0.21 0 0.04"/>
+  <include id="rs485" label="USB-to-RS485 adapter" ownership="library" dependency="rs485" position="0.13 0 0.02"/>
+  <host component="jetson" computing="host"/>
+  <attachment id="mounting_joint" label="Mounting joint" a="stand.solid:upright" b="hub.solid:stator" frame_a="0 0 0.065" rotation_a="0.7071067811865475 0 0 0.7071067811865476" geometry_a="789b7a3f5d41818b9994a1103a47ffeb5e55d12d36e9608be69032e99b52d64e" geometry_b="24c39d921914b99eea0dd413c3221f86bf9a602067ed2ce12aa7a29de5055086"/>
+  <attachment id="host_placement" label="Bench Host placement" a="stand.solid:upright" b="jetson.solid:housing" frame_a="0.21 0 0.04" collide="false" geometry_a="789b7a3f5d41818b9994a1103a47ffeb5e55d12d36e9608be69032e99b52d64e" geometry_b="d7b88f8312c9ab8a963256db23dcf5bb26b5579788bcc9f01863320cc3753088"/>
+  <attachment id="adapter_placement" label="Bench adapter placement" a="stand.solid:upright" b="rs485.solid:housing" frame_a="0.13 0 0.02" collide="false" geometry_a="789b7a3f5d41818b9994a1103a47ffeb5e55d12d36e9608be69032e99b52d64e" geometry_b="4f1c716cafe4002bd634c7265c75e1c182ca18a366d6ec13ae4c6e7446e6affc"/>
+  <wire id="adapter_usb" from="jetson.usb" to="rs485.usb"/>
+  <wire id="wheel_bus" from="rs485.bus" to="hub.bus"/>
+  <controller>
+    <export_port port="velocity" target="hub.motor.velocity"/>
+    <export_port port="encoder" target="hub.encoder.state"/>
+  </controller>
+</system>

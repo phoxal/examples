@@ -35,7 +35,14 @@ A simulated result only qualifies the modeled setup.
 | GPIO LED bench | [Scenario](hardware-benches/gpio-led-bench/scenario.xml) | Reuse the blue LED, model blink timing, and inspect the Linux GPIO Driver and Host binding with `phoxal-studio host bindings hardware-benches/gpio-led-bench`. |
 | ESP32 LED bench | [Dark Bench](hardware-benches/esp32-led-bench/scenario.xml) or [Cast Shadow](hardware-benches/esp32-led-bench/shadow.scenario.xml) | Measure blink timing, beam intensity, and the shadow from the ESP32. |
 | TT flywheel bench | [Scenario](hardware-benches/tt-flywheel-bench/scenario.xml) | Inspect the mounted gearmotor and measure the loaded shaft and flywheel speeds. |
-| DDSM115 wheel bench | [Scenario](hardware-benches/ddsm115-wheel-bench/scenario.xml) | Check the fixed stator, spinning axle, Encoder feedback, and coasting. Try the [speed and brake profile](hardware-benches/ddsm115-wheel-bench/speed-profile/scenario.xml). |
+| DDSM115 wheel bench | [Scenario](hardware-benches/ddsm115-wheel-bench/scenario.xml) or [physical Project](hardware-benches/ddsm115-wheel-bench/physical/project.xml) | Check the fixed stator, spinning axle, Encoder feedback, and coasting. Try the [speed and brake profile](hardware-benches/ddsm115-wheel-bench/speed-profile/scenario.xml) in simulation. The physical Project supplies the USB-to-RS485 route on a Jetson Host and exposes velocity commands and encoder readings in Hardware Test. |
+
+The physical wheel Project is ready for source and build checks, with physical qualification pending.
+Use matching builds of Studio and the Development Host for Hardware Test.
+Use `phoxal-studio host serial-requirements hardware-benches/ddsm115-wheel-bench/physical` to inspect the authored USB bus and motor requirement before reviewing the adapter on the enrolled Host.
+During a supervised test, the `encoder` State shows the measured shaft speed and its freshness.
+The execution report records brake acknowledgements after resource release.
+After release, confirm standstill with an independent speed measurement.
 
 ## Perception
 
